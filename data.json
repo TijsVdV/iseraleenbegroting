@@ -29,6 +29,12 @@
   "tijdlijn": [
     {
       "datum": "2026-11-28",
+      "tekst": "Mahdi (CD&V) roept Rousseau op om maandag toch naar het overleg te komen: \"Proberen de meningsverschillen te overstijgen.\"",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/mahdi-roept-rousseau-op-om-maandag-naar-overleg-te-komen-probe~1793247532380/"
+    },
+    {
+      "datum": "2026-11-28",
       "tekst": "Prévot noemt de eisen van Vooruit legitiem. Volgens hem zat er al bijna 1,2 miljard van de meest vermogenden in de tabel van De Wever.",
       "bron": "La Libre",
       "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/28/maxime-prevot-les-deux-debats-reclames-par-vooruit-sont-legitimes-les-engages-sont-prets-a-etre-des-allies-SS4E566XC5A7VK6YAPJOG5YE3U/"
@@ -92,12 +98,6 @@
       "tekst": "Na drie uur overleg met de premier zijn de vijf partijvoorzitters het eens om de inspanning op te trekken tot 13 miljard euro tegen 2029.",
       "bron": "La Libre",
       "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/24/crise-gouvernementale-les-presidents-de-partis-daccord-pour-elargir-leffort-budgetaire-a-13-milliards-deuros-PT6BQNMZKBCVNNFOXGPQA5WW4I/"
-    },
-    {
-      "datum": "2026-11-24",
-      "tekst": "Ex-vicepremier Vande Lanotte verdedigt Vooruit: beweren dat de partij verkiezingen wil, noemt hij belachelijk.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/partijvoorzitters-morgen-om-16-uur-bij-premier-de-wever-verwacht~1793247532380/"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Mahdi (CD&V) appelle Rousseau à venir quand même à la réunion de lundi : « Essayer de dépasser les divergences. »"
+      },
       {
         "tekst": "Prévot juge légitimes les demandes de Vooruit. Selon lui, le tableau de De Wever contenait déjà près de 1,2 milliard des plus aisés."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Après trois heures chez le Premier, les cinq présidents de parti s'accordent pour porter l'effort à 13 milliards d'ici 2029."
-      },
-      {
-        "tekst": "L'ex-vice-Premier Vande Lanotte défend Vooruit : affirmer que le parti veut des élections est ridicule, dit-il."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Mahdi (CD&V) ruft Rousseau auf, am Montag doch zum Treffen zu kommen: „Versuchen, die Differenzen zu überwinden.\""
+      },
       {
         "tekst": "Prévot nennt Vooruits Forderungen legitim. Laut ihm enthielt De Wevers Tabelle schon fast 1,2 Milliarden von den Wohlhabendsten."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Nach drei Stunden beim Premier einigen sich die fünf Parteichefs, die Anstrengung bis 2029 auf 13 Milliarden Euro anzuheben."
-      },
-      {
-        "tekst": "Ex-Vizepremier Vande Lanotte verteidigt Vooruit: Die Behauptung, die Partei wolle Wahlen, nennt er lächerlich."
       }
     ]
   }
