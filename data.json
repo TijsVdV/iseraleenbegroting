@@ -21,17 +21,29 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 82,
-  "lourdesReden": "Vooruit blijft aan boord, maar met twee breekpunten die de anderen niet zomaar slikken.",
+  "lourdes": 80,
+  "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "De premier roept de vijf partijvoorzitters maandag opnieuw samen. Vooruit schuift alleen aan als de anderen vooraf een miljonairstaks en de bescherming van de index toezeggen. Het monitoringcomité volgt begin volgende week.",
+  "samenvatting": "Na drie uur praten met de premier ziet Vooruit een stap in zijn richting, maar het bleef weg van het overleg met de partijvoorzitters. Woensdag komen de cijfers van het monitoringcomité en volgt een nieuwe uitnodiging aan alle vijf.",
   "tijdlijn": [
+    {
+      "datum": "2026-11-30",
+      "tekst": "Vier voorzitters praten zonder Vooruit. Rousseau ziet \"een stap in onze richting\", maar komt niet. Woensdag volgt een nieuwe uitnodiging.",
+      "bron": "RTBF",
+      "url": "https://www.rtbf.be/article/crise-gouvernementale-de-wever-et-rousseau-se-sont-vus-dimanche-soir-mais-l-incertitude-demeure-pour-la-suite-11823289"
+    },
     {
       "datum": "2026-11-30",
       "tekst": "De premier is bij koning Filip voor zijn eerste wekelijkse audiëntie, vlak voor het overleg met de partijvoorzitters om 14 uur.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/premier-de-wever-aangekomen-bij-koning-filip-voor-wekelijkse-aud~1796023339820/"
+    },
+    {
+      "datum": "2026-11-29",
+      "tekst": "De Wever en Rousseau praten zondagavond drie uur over de eisen van Vooruit. De premier doet voorstellen over index en miljonairs.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/partijvoorzitters-en-premier-de-wever-zitten-samen-na-aparte-ges~1796023339820"
     },
     {
       "datum": "2026-11-29",
@@ -86,32 +98,20 @@
       "tekst": "Vooruit blijft voorlopig in de regering, maar eist garanties: bescherming van de index en een miljonairstaks.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/vooruit-houdt-vast-aan-miljonairstaks-en-bescherming-index-regering-blijft-voorlopig-aan-2026-11-25"
-    },
-    {
-      "datum": "2026-11-25",
-      "tekst": "Vooruit beraadt zich over zijn deelname aan de regering en kondigt een persconferentie aan om 14.30 uur.",
-      "bron": "L'Avenir",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/25/crise-gouvernementale-de-wever-estime-que-sechapper-du-gouvernement-nest-pas-une-option-vooruit-annonce-une-conference-de-presse-a-14h30-CZDOAQDO5ZFOXLP2CUA3MZJDDA/"
-    },
-    {
-      "datum": "2026-11-25",
-      "tekst": "De Wever in de Kamer, zonder Vooruit te noemen: nu weglopen uit de regering zou geen optie mogen zijn.",
-      "bron": "BRUZZ",
-      "url": "https://www.bruzz.be/actua/politiek/vooruit-beraadt-zich-over-deelname-federale-regering-de-wever-vraagt-om-niet-weg-te-lopen-2026-11-25"
     }
   ],
   "volgende": {
-    "datum": "2026-11-30",
-    "label": "Om 14 uur zitten de partijvoorzitters samen bij de premier. Vooruit zegt niet te komen zonder duidelijkheid."
+    "datum": "2026-12-02",
+    "label": "Het monitoringcomité legt nieuwe begrotingscijfers voor en de premier nodigt opnieuw alle vijf partijvoorzitters uit."
   },
-  "weerbericht": "Maandag nieuwe bui, Vooruit wacht onder de luifel",
+  "weerbericht": "Een lege stoel, maar ook een stapje in de goede richting",
   "fr": {
-    "weerbericht": "Nouvelle averse lundi, Vooruit attend sous l'auvent",
-    "samenvatting": "Le Premier ministre réunit à nouveau les cinq présidents de parti lundi. Vooruit ne viendra que si les autres promettent d'avance une taxe sur les millionnaires et la protection de l'index. Le comité de monitoring suit début de semaine prochaine.",
-    "lourdesReden": "Vooruit reste à bord, mais avec deux points de rupture que les autres n'avaleront pas facilement.",
+    "weerbericht": "Une chaise vide, mais aussi un petit pas en avant",
+    "samenvatting": "Après trois heures avec le Premier, Vooruit voit un pas dans sa direction, mais a boudé la réunion des présidents. Mercredi arrivent les chiffres du comité de monitoring et une nouvelle invitation aux cinq.",
+    "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "À 14h, les présidents de parti se retrouvent chez le Premier. Vooruit dit ne pas venir sans clarté."
+      "label": "Le comité de monitoring présente de nouveaux chiffres et le Premier invite à nouveau les cinq présidents de parti."
     },
     "gemisteDeadlines": [
       {
@@ -129,7 +129,13 @@
     ],
     "tijdlijn": [
       {
+        "tekst": "Quatre présidents discutent sans Vooruit. Rousseau voit « un pas dans notre direction », mais ne vient pas. Nouvelle invitation mercredi."
+      },
+      {
         "tekst": "Le Premier est chez le roi Philippe pour sa première audience hebdomadaire, juste avant la réunion des présidents à 14h."
+      },
+      {
+        "tekst": "De Wever et Rousseau discutent trois heures dimanche soir des exigences de Vooruit. Le Premier fait des propositions."
       },
       {
         "tekst": "Depraetere et Seuntjens confirment : sans clarté sur l'index et la taxe millionnaires, Rousseau n'ira pas à la réunion de lundi."
@@ -157,22 +163,16 @@
       },
       {
         "tekst": "Vooruit reste au gouvernement pour l'instant, mais exige des garanties : protection de l'index et taxe sur les millionnaires."
-      },
-      {
-        "tekst": "Vooruit réfléchit à sa participation au gouvernement et annonce une conférence de presse à 14h30."
-      },
-      {
-        "tekst": "De Wever à la Chambre, sans nommer Vooruit : quitter le gouvernement maintenant ne devrait pas être une option."
       }
     ]
   },
   "de": {
-    "weerbericht": "Montag neuer Schauer, Vooruit wartet unterm Vordach",
-    "samenvatting": "Der Premier ruft die fünf Parteivorsitzenden am Montag erneut zusammen. Vooruit kommt nur, wenn die anderen vorab eine Millionärssteuer und den Schutz des Index zusagen. Das Monitoringkomitee folgt Anfang nächster Woche.",
-    "lourdesReden": "Vooruit bleibt an Bord, aber mit zwei Knackpunkten, die die anderen nicht einfach schlucken.",
+    "weerbericht": "Ein leerer Stuhl, aber auch ein kleiner Schritt nach vorn",
+    "samenvatting": "Nach drei Stunden mit dem Premier sieht Vooruit einen Schritt in seine Richtung, blieb aber dem Treffen der Parteichefs fern. Mittwoch kommen die Zahlen des Monitoringkomitees und eine neue Einladung an alle fünf.",
+    "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Um 14 Uhr treffen sich die Parteivorsitzenden beim Premier. Vooruit kommt nach eigenen Worten nicht ohne Klarheit."
+      "label": "Das Monitoringkomitee legt neue Haushaltszahlen vor und der Premier lädt erneut alle fünf Parteichefs ein."
     },
     "gemisteDeadlines": [
       {
@@ -190,7 +190,13 @@
     ],
     "tijdlijn": [
       {
+        "tekst": "Vier Parteichefs reden ohne Vooruit. Rousseau sieht „einen Schritt in unsere Richtung\", kommt aber nicht. Neue Einladung am Mittwoch."
+      },
+      {
         "tekst": "Der Premier ist bei König Philippe zur ersten wöchentlichen Audienz, kurz vor dem Treffen der Parteichefs um 14 Uhr."
+      },
+      {
+        "tekst": "De Wever und Rousseau sprechen Sonntagabend drei Stunden über Vooruits Forderungen. Der Premier macht Vorschläge."
       },
       {
         "tekst": "Depraetere und Seuntjens bestätigen: Ohne Klarheit zu Index und Millionärssteuer geht Rousseau am Montag nicht zum Treffen."
@@ -218,12 +224,6 @@
       },
       {
         "tekst": "Vooruit bleibt vorerst in der Regierung, fordert aber Garantien: Schutz der Indexierung und eine Millionärssteuer."
-      },
-      {
-        "tekst": "Vooruit berät über seine Regierungsbeteiligung und kündigt eine Pressekonferenz um 14.30 Uhr an."
-      },
-      {
-        "tekst": "De Wever in der Kammer, ohne Vooruit zu nennen: Jetzt aus der Regierung wegzulaufen, dürfe keine Option sein."
       }
     ]
   }
