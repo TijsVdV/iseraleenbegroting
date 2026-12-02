@@ -25,8 +25,20 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Het monitoringcomité komt vandaag met nieuwe cijfers, maar een overleg met de voorzitters komt er wellicht nog niet. Er wordt in werkgroepen gewerkt. Of Vooruit zijn garanties heeft gekregen, is onduidelijk.",
+  "samenvatting": "Het monitoringcomité valt minder somber uit dan gevreesd: 8,4 miljard is het minimum, de besproken 10 miljard volstaat. Vooruit wil terug aan tafel als het uitgenodigd wordt. Het overleg zou donderdag zijn.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-02",
+      "tekst": "Vooruit komt naar het overleg als het uitgenodigd wordt, om te zien of de anderen de index willen beschermen. Overleg wellicht donderdag.",
+      "bron": "La DH",
+      "url": "https://www.dhnet.be/actu/belgique/2026/12/02/crise-de-larizona-vooruit-revient-a-table-mais-exige-toujours-une-contribution-supplementaires-aux-millionnaires-6T435JUQWZFJ7F2HQQAYO6DWUM/"
+    },
+    {
+      "datum": "2026-12-02",
+      "tekst": "Monitoringcomité: tegen 2029 is minstens 8,4 miljard nodig, 700 miljoen meer dan in juli. De 10 miljard waarover gepraat wordt, volstaat.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/rapport-monitoringcomite-bevestigt-met-ingreep-van-10-miljard-e/"
+    },
     {
       "datum": "2026-12-02",
       "tekst": "Vandaag wellicht geen overleg van de voorzitters, meldt Belga. Er wordt achter de schermen gewerkt in werkgroepen van de kabinetten.",
@@ -86,32 +98,20 @@
       "tekst": "Depraetere en Seuntjens bevestigen: zonder duidelijkheid over index en miljonairstaks gaat Rousseau maandag niet naar het overleg.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/geen-vooruit-op-begrotingsgesprekken-zonder-duidelijkheid-over-index-en-miljonairstaks-2026-11-29"
-    },
-    {
-      "datum": "2026-11-29",
-      "tekst": "Rousseau in een nieuwsbrief aan de leden: \"Ik sta 1000% achter wat ik gezegd heb.\" Dat hij maandag aanschuift, lijkt weinig waarschijnlijk.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/rousseau-verdedigt-veelbesproken-persconferentie-ik-sta-1000-~1793247532380/"
-    },
-    {
-      "datum": "2026-11-28",
-      "tekst": "Mahdi (CD&V) roept Rousseau op om maandag toch naar het overleg te komen: \"Proberen de meningsverschillen te overstijgen.\"",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/mahdi-roept-rousseau-op-om-maandag-naar-overleg-te-komen-probe~1793247532380/"
     }
   ],
   "volgende": {
-    "datum": "2026-12-02",
-    "label": "Het monitoringcomité legt nieuwe cijfers voor. Een overleg met de voorzitters komt er vandaag wellicht nog niet."
+    "datum": "2026-12-03",
+    "label": "De premier zou de vijf voorzitters donderdag samenroepen. Vooruit wil komen als het uitgenodigd wordt."
   },
-  "weerbericht": "Stil aan de tafel, druk in de werkgroepen",
+  "weerbericht": "Opklaringen: de cijfers vallen mee en Vooruit wil terugkomen",
   "fr": {
-    "weerbericht": "Calme à la table, agitation en coulisses",
-    "samenvatting": "Le comité de monitoring livre aujourd'hui de nouveaux chiffres, mais la réunion des présidents n'aura sans doute pas encore lieu. On travaille en groupes de travail. Vooruit a-t-il obtenu ses garanties ? Mystère.",
+    "weerbericht": "Éclaircies : chiffres moins mauvais, Vooruit prêt à revenir",
+    "samenvatting": "Le comité de monitoring est moins sombre que prévu : 8,4 milliards au minimum, les 10 milliards discutés suffisent. Vooruit veut revenir à la table s'il est invité. La réunion aurait lieu jeudi.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le comité de monitoring présente de nouveaux chiffres. La réunion des présidents n'aura sans doute pas lieu aujourd'hui."
+      "label": "Le Premier réunirait les cinq présidents jeudi. Vooruit veut venir s'il est invité."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,12 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Vooruit viendra à la réunion s'il est invité, pour voir si les autres veulent protéger l'index. Réunion sans doute jeudi."
+      },
+      {
+        "tekst": "Comité de monitoring : il faut au moins 8,4 milliards d'ici 2029, 700 millions de plus qu'en juillet. Les 10 milliards discutés suffisent."
+      },
       {
         "tekst": "Pas de réunion des présidents aujourd'hui, selon Belga. Le travail se fait en coulisses, dans des groupes de travail intercabinets."
       },
@@ -157,22 +163,16 @@
       },
       {
         "tekst": "Depraetere et Seuntjens confirment : sans clarté sur l'index et la taxe millionnaires, Rousseau n'ira pas à la réunion de lundi."
-      },
-      {
-        "tekst": "Rousseau dans une lettre aux membres : « Je soutiens à 1000 % ce que j'ai dit. » Sa présence lundi semble peu probable."
-      },
-      {
-        "tekst": "Mahdi (CD&V) appelle Rousseau à venir quand même à la réunion de lundi : « Essayer de dépasser les divergences. »"
       }
     ]
   },
   "de": {
-    "weerbericht": "Ruhe am Tisch, Betrieb in den Arbeitsgruppen",
-    "samenvatting": "Das Monitoringkomitee liefert heute neue Zahlen, ein Treffen der Vorsitzenden gibt es aber wohl noch nicht. Gearbeitet wird in Arbeitsgruppen. Ob Vooruit seine Garantien bekommen hat, ist unklar.",
+    "weerbericht": "Aufheiterungen: bessere Zahlen, Vooruit will zurückkommen",
+    "samenvatting": "Das Monitoringkomitee fällt weniger düster aus als befürchtet: 8,4 Milliarden sind das Minimum, die diskutierten 10 Milliarden reichen. Vooruit will zurück an den Tisch, wenn es eingeladen wird. Das Treffen wäre am Donnerstag.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Das Monitoringkomitee legt neue Zahlen vor. Ein Treffen der Vorsitzenden gibt es heute wohl noch nicht."
+      "label": "Der Premier würde die fünf Vorsitzenden am Donnerstag einberufen. Vooruit will kommen, wenn es eingeladen wird."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,12 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Vooruit kommt zum Treffen, wenn es eingeladen wird, um zu sehen, ob die anderen den Index schützen wollen. Treffen wohl Donnerstag."
+      },
+      {
+        "tekst": "Monitoringkomitee: Bis 2029 sind mindestens 8,4 Milliarden nötig, 700 Millionen mehr als im Juli. Die diskutierten 10 Milliarden reichen."
+      },
       {
         "tekst": "Heute wohl kein Treffen der Vorsitzenden, meldet Belga. Hinter den Kulissen arbeiten Arbeitsgruppen der Kabinette."
       },
@@ -218,12 +224,6 @@
       },
       {
         "tekst": "Depraetere und Seuntjens bestätigen: Ohne Klarheit zu Index und Millionärssteuer geht Rousseau am Montag nicht zum Treffen."
-      },
-      {
-        "tekst": "Rousseau im Newsletter an die Mitglieder: „Ich stehe zu 1000 % hinter dem, was ich gesagt habe.\" Montag kommt er wohl nicht."
-      },
-      {
-        "tekst": "Mahdi (CD&V) ruft Rousseau auf, am Montag doch zum Treffen zu kommen: „Versuchen, die Differenzen zu überwinden.\""
       }
     ]
   }
