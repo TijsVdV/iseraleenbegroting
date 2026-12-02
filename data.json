@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-01",
+  "bijgewerkt": "2026-12-02",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -25,8 +25,14 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Morgen legt het monitoringcomité nieuwe cijfers voor en zijn alle vijf voorzitters uitgenodigd. Of Rousseau komt, is onduidelijk: de ene bron zegt misschien, de andere nee. Intussen gaan de noodbudgetten voor 2027 door de Kamercommissie.",
+  "samenvatting": "Het monitoringcomité komt vandaag met nieuwe cijfers, maar een overleg met de voorzitters komt er wellicht nog niet. Er wordt in werkgroepen gewerkt. Of Vooruit zijn garanties heeft gekregen, is onduidelijk.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-02",
+      "tekst": "Vandaag wellicht geen overleg van de voorzitters, meldt Belga. Er wordt achter de schermen gewerkt in werkgroepen van de kabinetten.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/vandaag-wellicht-geen-bijeenkomst-arizonapartijvoorzitters~1796023339820/"
+    },
     {
       "datum": "2026-12-01",
       "tekst": "Een socialistische bron sluit niet uit dat Rousseau woensdag toch aanschuift. Er lopen contacten om de boodschappen recht te zetten.",
@@ -92,26 +98,20 @@
       "tekst": "Mahdi (CD&V) roept Rousseau op om maandag toch naar het overleg te komen: \"Proberen de meningsverschillen te overstijgen.\"",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/mahdi-roept-rousseau-op-om-maandag-naar-overleg-te-komen-probe~1793247532380/"
-    },
-    {
-      "datum": "2026-11-28",
-      "tekst": "Prévot noemt de eisen van Vooruit legitiem. Volgens hem zat er al bijna 1,2 miljard van de meest vermogenden in de tabel van De Wever.",
-      "bron": "La Libre",
-      "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/28/maxime-prevot-les-deux-debats-reclames-par-vooruit-sont-legitimes-les-engages-sont-prets-a-etre-des-allies-SS4E566XC5A7VK6YAPJOG5YE3U/"
     }
   ],
   "volgende": {
     "datum": "2026-12-02",
-    "label": "Het monitoringcomité legt nieuwe cijfers voor. Alle vijf voorzitters zijn uitgenodigd; of Rousseau komt, is onzeker."
+    "label": "Het monitoringcomité legt nieuwe cijfers voor. Een overleg met de voorzitters komt er vandaag wellicht nog niet."
   },
-  "weerbericht": "Misschien toch een volle tafel, misschien ook niet",
+  "weerbericht": "Stil aan de tafel, druk in de werkgroepen",
   "fr": {
-    "weerbericht": "Peut-être une table complète, peut-être pas",
-    "samenvatting": "Demain, le comité de monitoring présente de nouveaux chiffres et les cinq présidents sont invités. Rousseau viendra-t-il ? Une source dit peut-être, une autre non. Entre-temps, les douzièmes provisoires pour 2027 passent en commission.",
+    "weerbericht": "Calme à la table, agitation en coulisses",
+    "samenvatting": "Le comité de monitoring livre aujourd'hui de nouveaux chiffres, mais la réunion des présidents n'aura sans doute pas encore lieu. On travaille en groupes de travail. Vooruit a-t-il obtenu ses garanties ? Mystère.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le comité de monitoring présente de nouveaux chiffres. Les cinq présidents sont invités ; la venue de Rousseau reste incertaine."
+      "label": "Le comité de monitoring présente de nouveaux chiffres. La réunion des présidents n'aura sans doute pas lieu aujourd'hui."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Pas de réunion des présidents aujourd'hui, selon Belga. Le travail se fait en coulisses, dans des groupes de travail intercabinets."
+      },
       {
         "tekst": "Selon une source socialiste, Rousseau pourrait quand même venir mercredi. Des contacts sont en cours pour clarifier les messages."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Mahdi (CD&V) appelle Rousseau à venir quand même à la réunion de lundi : « Essayer de dépasser les divergences. »"
-      },
-      {
-        "tekst": "Prévot juge légitimes les demandes de Vooruit. Selon lui, le tableau de De Wever contenait déjà près de 1,2 milliard des plus aisés."
       }
     ]
   },
   "de": {
-    "weerbericht": "Vielleicht doch ein voller Tisch, vielleicht nicht",
-    "samenvatting": "Morgen legt das Monitoringkomitee neue Zahlen vor, alle fünf Vorsitzenden sind eingeladen. Ob Rousseau kommt, ist unklar: Eine Quelle sagt vielleicht, eine andere nein. Derweil passieren die Nothaushalte für 2027 den Kammerausschuss.",
+    "weerbericht": "Ruhe am Tisch, Betrieb in den Arbeitsgruppen",
+    "samenvatting": "Das Monitoringkomitee liefert heute neue Zahlen, ein Treffen der Vorsitzenden gibt es aber wohl noch nicht. Gearbeitet wird in Arbeitsgruppen. Ob Vooruit seine Garantien bekommen hat, ist unklar.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Das Monitoringkomitee legt neue Zahlen vor. Alle fünf Vorsitzenden sind eingeladen; ob Rousseau kommt, ist unsicher."
+      "label": "Das Monitoringkomitee legt neue Zahlen vor. Ein Treffen der Vorsitzenden gibt es heute wohl noch nicht."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Heute wohl kein Treffen der Vorsitzenden, meldet Belga. Hinter den Kulissen arbeiten Arbeitsgruppen der Kabinette."
+      },
       {
         "tekst": "Laut einer sozialistischen Quelle könnte Rousseau am Mittwoch doch kommen. Es laufen Kontakte, um die Botschaften zu klären."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Mahdi (CD&V) ruft Rousseau auf, am Montag doch zum Treffen zu kommen: „Versuchen, die Differenzen zu überwinden.\""
-      },
-      {
-        "tekst": "Prévot nennt Vooruits Forderungen legitim. Laut ihm enthielt De Wevers Tabelle schon fast 1,2 Milliarden von den Wohlhabendsten."
       }
     ]
   }
