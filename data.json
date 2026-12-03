@@ -25,8 +25,14 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Voor het eerst sinds een week zit Vooruit weer mee aan tafel. De premier legt de voorzitters en vicepremiers vandaag om 11 uur een nieuw voorstel voor. Wie daarop niet wil verder praten, moet het zeggen.",
+  "samenvatting": "Voor het eerst sinds een week zitten alle vijf partijen weer samen, ook Vooruit. Sinds 11 uur ligt het nieuwe voorstel van De Wever op tafel. Wie daarop niet wil verder praten, moet het zeggen.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-03",
+      "tekst": "Om 11 uur zit iedereen aan tafel, ook Rousseau en Vandenbroucke. Ze moeten zeggen of ze op basis van het nieuwe voorstel verder praten.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/hij-is-erbij-ook-vooruitvoorzitter-conner-rousseau-sluit-aan-b~1796023339820/"
+    },
     {
       "datum": "2026-12-02",
       "tekst": "De premier roept voorzitters en vicepremiers, ook van Vooruit, donderdag om 11 uur samen voor een nieuw voorstel. \"Erop of eronder.\"",
@@ -92,26 +98,20 @@
       "tekst": "De premier is bij koning Filip voor zijn eerste wekelijkse audiëntie, vlak voor het overleg met de partijvoorzitters om 14 uur.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/premier-de-wever-aangekomen-bij-koning-filip-voor-wekelijkse-aud~1796023339820/"
-    },
-    {
-      "datum": "2026-11-29",
-      "tekst": "De Wever en Rousseau praten zondagavond drie uur over de eisen van Vooruit. De premier doet voorstellen over index en miljonairs.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/partijvoorzitters-en-premier-de-wever-zitten-samen-na-aparte-ges~1796023339820"
     }
   ],
   "volgende": {
     "datum": "2026-12-03",
-    "label": "Om 11 uur legt De Wever een nieuw voorstel op tafel. Alle vijf partijen zijn er, ook Vooruit."
+    "label": "Het overleg over het nieuwe voorstel van De Wever loopt. Praten de vijf partijen op die basis verder?"
   },
-  "weerbericht": "Vandaag om 11 uur: erop of eronder",
+  "weerbericht": "Volle tafel, gesloten deuren",
   "fr": {
-    "weerbericht": "Aujourd'hui à 11h : ça passe ou ça casse",
-    "samenvatting": "Pour la première fois depuis une semaine, Vooruit revient à la table. Le Premier présente aujourd'hui à 11h une nouvelle proposition aux présidents et vice-Premiers. Qui ne veut pas continuer sur cette base doit le dire.",
+    "weerbericht": "Table complète, portes closes",
+    "samenvatting": "Pour la première fois depuis une semaine, les cinq partis sont réunis, Vooruit compris. Depuis 11h, la nouvelle proposition de De Wever est sur la table. Qui ne veut pas continuer sur cette base doit le dire.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "À 11h, De Wever dépose une nouvelle proposition. Les cinq partis sont là, Vooruit compris."
+      "label": "La réunion sur la nouvelle proposition de De Wever est en cours. Les cinq partis continueront-ils sur cette base ?"
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "À 11h, tout le monde est à table, Rousseau et Vandenbroucke compris. Ils doivent dire s’ils continuent sur base de la nouvelle proposition."
+      },
       {
         "tekst": "Le Premier convoque présidents et vice-Premiers, Vooruit compris, jeudi à 11h pour une nouvelle proposition. \"À prendre ou à laisser.\""
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le Premier est chez le roi Philippe pour sa première audience hebdomadaire, juste avant la réunion des présidents à 14h."
-      },
-      {
-        "tekst": "De Wever et Rousseau discutent trois heures dimanche soir des exigences de Vooruit. Le Premier fait des propositions."
       }
     ]
   },
   "de": {
-    "weerbericht": "Heute um 11 Uhr: alles oder nichts",
-    "samenvatting": "Zum ersten Mal seit einer Woche sitzt Vooruit wieder mit am Tisch. Der Premier legt den Vorsitzenden und Vizepremiers heute um 11 Uhr einen neuen Vorschlag vor. Wer darauf nicht weiterverhandeln will, muss es sagen.",
+    "weerbericht": "Voller Tisch, geschlossene Türen",
+    "samenvatting": "Zum ersten Mal seit einer Woche sitzen alle fünf Parteien zusammen, auch Vooruit. Seit 11 Uhr liegt der neue Vorschlag von De Wever auf dem Tisch. Wer darauf nicht weiterverhandeln will, muss es sagen.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Um 11 Uhr legt De Wever einen neuen Vorschlag vor. Alle fünf Parteien sind dabei, auch Vooruit."
+      "label": "Das Treffen über den neuen Vorschlag von De Wever läuft. Verhandeln die fünf Parteien auf dieser Basis weiter?"
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Um 11 Uhr sitzen alle am Tisch, auch Rousseau und Vandenbroucke. Sie müssen sagen, ob sie auf Basis des neuen Vorschlags weiterreden."
+      },
       {
         "tekst": "Der Premier lädt Vorsitzende und Vizepremiers, auch von Vooruit, für Donnerstag 11 Uhr zu einem neuen Vorschlag. \"Wohl alles oder nichts.\""
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Der Premier ist bei König Philippe zur ersten wöchentlichen Audienz, kurz vor dem Treffen der Parteichefs um 14 Uhr."
-      },
-      {
-        "tekst": "De Wever und Rousseau sprechen Sonntagabend drei Stunden über Vooruits Forderungen. Der Premier macht Vorschläge."
       }
     ]
   }
