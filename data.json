@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-02",
+  "bijgewerkt": "2026-12-03",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -25,8 +25,14 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Het monitoringcomité valt minder somber uit dan gevreesd: 8,4 miljard is het minimum, de besproken 10 miljard volstaat. Vooruit wil terug aan tafel als het uitgenodigd wordt. Het overleg zou donderdag zijn.",
+  "samenvatting": "Voor het eerst sinds een week zit Vooruit weer mee aan tafel. De premier legt de voorzitters en vicepremiers vandaag om 11 uur een nieuw voorstel voor. Wie daarop niet wil verder praten, moet het zeggen.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-02",
+      "tekst": "De premier roept voorzitters en vicepremiers, ook van Vooruit, donderdag om 11 uur samen voor een nieuw voorstel. \"Erop of eronder.\"",
+      "bron": "RTBF",
+      "url": "https://www.rtbf.be/article/crise-gouvernementale-bart-de-wever-convoque-les-vice-premiers-ministres-et-les-presidents-de-partis-ce-jeudi-a-11h30-11824466"
+    },
     {
       "datum": "2026-12-02",
       "tekst": "Vooruit komt naar het overleg als het uitgenodigd wordt, om te zien of de anderen de index willen beschermen. Overleg wellicht donderdag.",
@@ -92,26 +98,20 @@
       "tekst": "De Wever en Rousseau praten zondagavond drie uur over de eisen van Vooruit. De premier doet voorstellen over index en miljonairs.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/partijvoorzitters-en-premier-de-wever-zitten-samen-na-aparte-ges~1796023339820"
-    },
-    {
-      "datum": "2026-11-29",
-      "tekst": "Depraetere en Seuntjens bevestigen: zonder duidelijkheid over index en miljonairstaks gaat Rousseau maandag niet naar het overleg.",
-      "bron": "BRUZZ",
-      "url": "https://www.bruzz.be/actua/politiek/geen-vooruit-op-begrotingsgesprekken-zonder-duidelijkheid-over-index-en-miljonairstaks-2026-11-29"
     }
   ],
   "volgende": {
     "datum": "2026-12-03",
-    "label": "De premier zou de vijf voorzitters donderdag samenroepen. Vooruit wil komen als het uitgenodigd wordt."
+    "label": "Om 11 uur legt De Wever een nieuw voorstel op tafel. Alle vijf partijen zijn er, ook Vooruit."
   },
-  "weerbericht": "Opklaringen: de cijfers vallen mee en Vooruit wil terugkomen",
+  "weerbericht": "Vandaag om 11 uur: erop of eronder",
   "fr": {
-    "weerbericht": "Éclaircies : chiffres moins mauvais, Vooruit prêt à revenir",
-    "samenvatting": "Le comité de monitoring est moins sombre que prévu : 8,4 milliards au minimum, les 10 milliards discutés suffisent. Vooruit veut revenir à la table s'il est invité. La réunion aurait lieu jeudi.",
+    "weerbericht": "Aujourd'hui à 11h : ça passe ou ça casse",
+    "samenvatting": "Pour la première fois depuis une semaine, Vooruit revient à la table. Le Premier présente aujourd'hui à 11h une nouvelle proposition aux présidents et vice-Premiers. Qui ne veut pas continuer sur cette base doit le dire.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le Premier réunirait les cinq présidents jeudi. Vooruit veut venir s'il est invité."
+      "label": "À 11h, De Wever dépose une nouvelle proposition. Les cinq partis sont là, Vooruit compris."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le Premier convoque présidents et vice-Premiers, Vooruit compris, jeudi à 11h pour une nouvelle proposition. \"À prendre ou à laisser.\""
+      },
       {
         "tekst": "Vooruit viendra à la réunion s'il est invité, pour voir si les autres veulent protéger l'index. Réunion sans doute jeudi."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "De Wever et Rousseau discutent trois heures dimanche soir des exigences de Vooruit. Le Premier fait des propositions."
-      },
-      {
-        "tekst": "Depraetere et Seuntjens confirment : sans clarté sur l'index et la taxe millionnaires, Rousseau n'ira pas à la réunion de lundi."
       }
     ]
   },
   "de": {
-    "weerbericht": "Aufheiterungen: bessere Zahlen, Vooruit will zurückkommen",
-    "samenvatting": "Das Monitoringkomitee fällt weniger düster aus als befürchtet: 8,4 Milliarden sind das Minimum, die diskutierten 10 Milliarden reichen. Vooruit will zurück an den Tisch, wenn es eingeladen wird. Das Treffen wäre am Donnerstag.",
+    "weerbericht": "Heute um 11 Uhr: alles oder nichts",
+    "samenvatting": "Zum ersten Mal seit einer Woche sitzt Vooruit wieder mit am Tisch. Der Premier legt den Vorsitzenden und Vizepremiers heute um 11 Uhr einen neuen Vorschlag vor. Wer darauf nicht weiterverhandeln will, muss es sagen.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Der Premier würde die fünf Vorsitzenden am Donnerstag einberufen. Vooruit will kommen, wenn es eingeladen wird."
+      "label": "Um 11 Uhr legt De Wever einen neuen Vorschlag vor. Alle fünf Parteien sind dabei, auch Vooruit."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Der Premier lädt Vorsitzende und Vizepremiers, auch von Vooruit, für Donnerstag 11 Uhr zu einem neuen Vorschlag. \"Wohl alles oder nichts.\""
+      },
       {
         "tekst": "Vooruit kommt zum Treffen, wenn es eingeladen wird, um zu sehen, ob die anderen den Index schützen wollen. Treffen wohl Donnerstag."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "De Wever und Rousseau sprechen Sonntagabend drei Stunden über Vooruits Forderungen. Der Premier macht Vorschläge."
-      },
-      {
-        "tekst": "Depraetere und Seuntjens bestätigen: Ohne Klarheit zu Index und Millionärssteuer geht Rousseau am Montag nicht zum Treffen."
       }
     ]
   }
