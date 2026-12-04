@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-03",
+  "bijgewerkt": "2026-12-04",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -27,6 +27,12 @@
   "paleisbezoeken": 5,
   "samenvatting": "Het \"laatste voorstel\" van De Wever haalt het niet: meerdere partijen gaan niet mee. Nu volgt een conclaaf, en wie er niet uit raakt voor 1 januari, stelt het einde van de regering vast. Vooruit zegt dat het meegaat.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-03",
+      "tekst": "Het conclaaf zou maandag kunnen beginnen, maar details zijn er nog niet. Index en fiscaliteit blijven de grote twistpunten.",
+      "bron": "L'Avenir",
+      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/03/budget-federal-malgre-le-feu-vert-a-un-conclave-ces-dossiers-qui-divisent-toujours-larizona-HD6HQ6MSFVAF7KOPVRF44VUIKU/"
+    },
     {
       "datum": "2026-12-03",
       "tekst": "Rousseau: \"Als de premier in conclaaf wil, zullen we gaan.\" Vandenbroucke: drie partijen wilden niet onderhandelen op basis van die tabel.",
@@ -92,26 +98,20 @@
       "tekst": "De Kamercommissie Financiën keurt de eerste schijf voorlopige twaalfden voor 2027 goed. De plenaire Kamer moet nog stemmen.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/rousseau-overweegt-om-toch-naar-vergadering-met-arizona-partijen-af-te-zakken-2026-12-01"
-    },
-    {
-      "datum": "2026-11-30",
-      "tekst": "Bouchez (MR) ontkent dat er echte voorstellen voor Vooruit op tafel lagen: \"Vooruit vertelt de waarheid niet.\"",
-      "bron": "L'Avenir",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/30/budget-federal-larizona-senlise-dans-un-dialogue-de-sourds-ce-quil-faut-retenir-de-cette-journee-de-negociations-infructueuses-YBP67R5FSBEX3PP4QDAZNVLLQI/"
     }
   ],
   "volgende": {
-    "datum": "2027-01-01",
-    "label": "Deadline van De Wever: voor 1 januari een akkoord in het conclaaf, of het einde van de regering. Startdatum nog onbekend."
+    "datum": "2026-12-07",
+    "label": "Het conclaaf begint wellicht zondag of maandag. Doel: een akkoord voor 1 januari, anders valt de regering."
   },
-  "weerbericht": "Geen akkoord, wel een conclaaf in aantocht",
+  "weerbericht": "Stilte voor het conclaaf",
   "fr": {
-    "weerbericht": "Pas d’accord, mais un conclave en vue",
+    "weerbericht": "Le calme avant le conclave",
     "samenvatting": "La « dernière proposition » de De Wever échoue : plusieurs partis refusent. Place à un conclave : sans accord avant le 1er janvier, les partenaires constatent la fin du gouvernement. Vooruit dit qu'il ira.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Échéance de De Wever : un accord en conclave avant le 1er janvier, ou la fin du gouvernement. Date de début encore inconnue."
+      "label": "Le conclave débute sans doute dimanche ou lundi. Objectif : un accord avant le 1er janvier, sinon le gouvernement tombe."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le conclave pourrait débuter lundi, mais aucun détail n'a filtré. L'index et la fiscalité restent les grands points de discorde."
+      },
       {
         "tekst": "Rousseau : \"Si le Premier veut un conclave, nous irons.\" Vandenbroucke : trois partis refusaient de négocier sur base de ce tableau."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "La commission Finances de la Chambre approuve la première tranche de douzièmes provisoires pour 2027. La plénière doit encore voter."
-      },
-      {
-        "tekst": "Bouchez (MR) conteste que de vraies propositions aient été faites à Vooruit : « Vooruit ne dit pas la vérité. »"
       }
     ]
   },
   "de": {
-    "weerbericht": "Keine Einigung, aber ein Konklave in Sicht",
+    "weerbericht": "Ruhe vor dem Konklave",
     "samenvatting": "Der \"letzte Vorschlag\" von De Wever scheitert: Mehrere Parteien ziehen nicht mit. Jetzt folgt ein Konklave; ohne Einigung vor dem 1. Januar stellen die Partner das Ende der Regierung fest. Vooruit sagt, es geht hin.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Frist von De Wever: vor dem 1. Januar eine Einigung im Konklave, oder das Ende der Regierung. Starttermin noch unbekannt."
+      "label": "Das Konklave beginnt wohl Sonntag oder Montag. Ziel: eine Einigung vor dem 1. Januar, sonst fällt die Regierung."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Das Konklave könnte am Montag beginnen, Details gibt es noch keine. Index und Steuern bleiben die großen Streitpunkte."
+      },
       {
         "tekst": "Rousseau: \"Wenn der Premier ein Konklave will, gehen wir hin.\" Vandenbroucke: Drei Parteien wollten nicht auf dieser Basis verhandeln."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Der Finanzausschuss der Kammer billigt die erste Tranche vorläufiger Zwölftel für 2027. Das Plenum muss noch abstimmen."
-      },
-      {
-        "tekst": "Bouchez (MR) bestreitet, dass es echte Vorschläge für Vooruit gab: „Vooruit sagt nicht die Wahrheit.\""
       }
     ]
   }
