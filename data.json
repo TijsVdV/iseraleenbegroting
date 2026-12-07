@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-05",
+  "bijgewerkt": "2026-12-07",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -27,6 +27,12 @@
   "paleisbezoeken": 5,
   "samenvatting": "Maandag om 14 uur gaan de vijf partijvoorzitters in conclaaf, ergens in Brussel. Vertrekpunt is 10 miljard tegen 2029, maar iedereen behalve N-VA wil dat kader herzien. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-06",
+      "tekst": "Rousseau op de vooravond van het conclaaf: \"Als ik val, valt de regering ook.\" Hij belooft te vechten \"tot de uitputting\".",
+      "bron": "La Libre",
+      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA/"
+    },
     {
       "datum": "2026-12-05",
       "tekst": "Conclaaf met enkel de vijf partijvoorzitters, ergens in Brussel, zonder overnachtingen en met gsm op zak. De exacte plek ligt nog niet vast.",
@@ -92,21 +98,15 @@
       "tekst": "Monitoringcomité: tegen 2029 is minstens 8,4 miljard nodig, 700 miljoen meer dan in juli. De 10 miljard waarover gepraat wordt, volstaat.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/rapport-monitoringcomite-bevestigt-met-ingreep-van-10-miljard-e/"
-    },
-    {
-      "datum": "2026-12-02",
-      "tekst": "Vandaag wellicht geen overleg van de voorzitters, meldt Belga. Er wordt achter de schermen gewerkt in werkgroepen van de kabinetten.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/vandaag-wellicht-geen-bijeenkomst-arizonapartijvoorzitters~1796023339820/"
     }
   ],
   "volgende": {
     "datum": "2026-12-07",
     "label": "Om 14 uur begint het conclaaf van de vijf partijvoorzitters, ergens in Brussel. Doel: een akkoord voor 1 januari."
   },
-  "weerbericht": "Maandag 14 uur: deuren dicht",
+  "weerbericht": "Vandaag 14 uur: deuren dicht",
   "fr": {
-    "weerbericht": "Lundi 14h : portes closes",
+    "weerbericht": "Aujourd'hui 14h : portes closes",
     "samenvatting": "Lundi à 14h, les cinq présidents de parti entrent en conclave, quelque part à Bruxelles. Base : 10 milliards d'ici 2029, mais tous sauf la N-VA veulent revoir ce cadre. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Rousseau à la veille du conclave : \"Si je tombe, le gouvernement tombera aussi.\" Il promet de se battre \"jusqu'à l'épuisement\"."
+      },
       {
         "tekst": "Conclave avec les cinq présidents de parti seulement, quelque part à Bruxelles, sans nuitées et GSM en poche. Lieu exact pas encore fixé."
       },
@@ -160,14 +163,11 @@
       },
       {
         "tekst": "Comité de monitoring : il faut au moins 8,4 milliards d'ici 2029, 700 millions de plus qu'en juillet. Les 10 milliards discutés suffisent."
-      },
-      {
-        "tekst": "Pas de réunion des présidents aujourd'hui, selon Belga. Le travail se fait en coulisses, dans des groupes de travail intercabinets."
       }
     ]
   },
   "de": {
-    "weerbericht": "Montag 14 Uhr: Türen zu",
+    "weerbericht": "Heute 14 Uhr: Türen zu",
     "samenvatting": "Montag um 14 Uhr gehen die fünf Parteivorsitzenden ins Konklave, irgendwo in Brüssel. Basis: 10 Milliarden bis 2029, doch alle außer N-VA wollen den Rahmen ändern. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Rousseau am Vorabend des Konklaves: \"Wenn ich falle, fällt auch die Regierung.\" Er verspricht zu kämpfen \"bis zur Erschöpfung\"."
+      },
       {
         "tekst": "Konklave nur mit den fünf Parteivorsitzenden, irgendwo in Brüssel, ohne Übernachtung und mit Handy. Der genaue Ort steht noch nicht fest."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Monitoringkomitee: Bis 2029 sind mindestens 8,4 Milliarden nötig, 700 Millionen mehr als im Juli. Die diskutierten 10 Milliarden reichen."
-      },
-      {
-        "tekst": "Heute wohl kein Treffen der Vorsitzenden, meldet Belga. Hinter den Kulissen arbeiten Arbeitsgruppen der Kabinette."
       }
     ]
   }
