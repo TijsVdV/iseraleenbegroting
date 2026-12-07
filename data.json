@@ -25,8 +25,20 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Maandag om 14 uur gaan de vijf partijvoorzitters in conclaaf, ergens in Brussel. Vertrekpunt is 10 miljard tegen 2029, maar iedereen behalve N-VA wil dat kader herzien. Zonder akkoord voor 1 januari valt de regering.",
+  "samenvatting": "Het conclaaf is begonnen: sinds 14 uur zitten de vijf partijvoorzitters met De Wever in de Lambermont. Ze zoeken 10 miljard tegen 2029. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-07",
+      "tekst": "Uit de Lambermont klinkt het dat de sfeer \"sereen en discreet\" is. Of de voorzitters de nacht ingaan, is nog onduidelijk.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-begonnen-mahdi-naar-binnen-in-de-veronderst~1796023339820"
+    },
+    {
+      "datum": "2026-12-07",
+      "tekst": "Het conclaaf is om 14 uur begonnen in de Lambermont, de ambtswoning van De Wever. De locatie bleef tot het laatste moment geheim.",
+      "bron": "BRUZZ",
+      "url": "https://www.bruzz.be/actua/politiek/begrotingsconclaaf-gaat-van-start-ambtswoning-de-wever-2026-12-07"
+    },
     {
       "datum": "2026-12-06",
       "tekst": "Rousseau op de vooravond van het conclaaf: \"Als ik val, valt de regering ook.\" Hij belooft te vechten \"tot de uitputting\".",
@@ -86,32 +98,20 @@
       "tekst": "De premier roept voorzitters en vicepremiers, ook van Vooruit, donderdag om 11 uur samen voor een nieuw voorstel. \"Erop of eronder.\"",
       "bron": "RTBF",
       "url": "https://www.rtbf.be/article/crise-gouvernementale-bart-de-wever-convoque-les-vice-premiers-ministres-et-les-presidents-de-partis-ce-jeudi-a-11h30-11824466"
-    },
-    {
-      "datum": "2026-12-02",
-      "tekst": "Vooruit komt naar het overleg als het uitgenodigd wordt, om te zien of de anderen de index willen beschermen. Overleg wellicht donderdag.",
-      "bron": "La DH",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/02/crise-de-larizona-vooruit-revient-a-table-mais-exige-toujours-une-contribution-supplementaires-aux-millionnaires-6T435JUQWZFJ7F2HQQAYO6DWUM/"
-    },
-    {
-      "datum": "2026-12-02",
-      "tekst": "Monitoringcomité: tegen 2029 is minstens 8,4 miljard nodig, 700 miljoen meer dan in juli. De 10 miljard waarover gepraat wordt, volstaat.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/rapport-monitoringcomite-bevestigt-met-ingreep-van-10-miljard-e/"
     }
   ],
   "volgende": {
-    "datum": "2026-12-07",
-    "label": "Om 14 uur begint het conclaaf van de vijf partijvoorzitters, ergens in Brussel. Doel: een akkoord voor 1 januari."
+    "datum": "2027-01-01",
+    "label": "Het conclaaf loopt in de Lambermont. Deadline: een akkoord voor 1 januari, anders valt de regering."
   },
-  "weerbericht": "Vandaag 14 uur: deuren dicht",
+  "weerbericht": "Deuren dicht in de Lambermont",
   "fr": {
-    "weerbericht": "Aujourd'hui 14h : portes closes",
-    "samenvatting": "Lundi à 14h, les cinq présidents de parti entrent en conclave, quelque part à Bruxelles. Base : 10 milliards d'ici 2029, mais tous sauf la N-VA veulent revoir ce cadre. Sans accord avant le 1er janvier, le gouvernement tombe.",
+    "weerbericht": "Portes closes au Lambermont",
+    "samenvatting": "Le conclave a commencé : depuis 14h, les cinq présidents de parti sont réunis avec De Wever au Lambermont. Ils cherchent 10 milliards d'ici 2029. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "À 14h débute le conclave des cinq présidents de parti, quelque part à Bruxelles. Objectif : un accord avant le 1er janvier."
+      "label": "Le conclave est en cours au Lambermont. Échéance : un accord avant le 1er janvier, sinon le gouvernement tombe."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,12 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Au Lambermont, l'ambiance serait \"sereine et discrète\". On ne sait pas encore si les présidents iront jusque dans la nuit."
+      },
+      {
+        "tekst": "Le conclave a débuté à 14h au Lambermont, la résidence officielle de De Wever. Le lieu est resté secret jusqu'au dernier moment."
+      },
       {
         "tekst": "Rousseau à la veille du conclave : \"Si je tombe, le gouvernement tombera aussi.\" Il promet de se battre \"jusqu'à l'épuisement\"."
       },
@@ -157,22 +163,16 @@
       },
       {
         "tekst": "Le Premier convoque présidents et vice-Premiers, Vooruit compris, jeudi à 11h pour une nouvelle proposition. \"À prendre ou à laisser.\""
-      },
-      {
-        "tekst": "Vooruit viendra à la réunion s'il est invité, pour voir si les autres veulent protéger l'index. Réunion sans doute jeudi."
-      },
-      {
-        "tekst": "Comité de monitoring : il faut au moins 8,4 milliards d'ici 2029, 700 millions de plus qu'en juillet. Les 10 milliards discutés suffisent."
       }
     ]
   },
   "de": {
-    "weerbericht": "Heute 14 Uhr: Türen zu",
-    "samenvatting": "Montag um 14 Uhr gehen die fünf Parteivorsitzenden ins Konklave, irgendwo in Brüssel. Basis: 10 Milliarden bis 2029, doch alle außer N-VA wollen den Rahmen ändern. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
+    "weerbericht": "Türen zu im Lambermont",
+    "samenvatting": "Das Konklave hat begonnen: Seit 14 Uhr sitzen die fünf Parteivorsitzenden mit De Wever im Lambermont. Sie suchen 10 Milliarden bis 2029. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Um 14 Uhr beginnt das Konklave der fünf Parteivorsitzenden, irgendwo in Brüssel. Ziel: eine Einigung vor dem 1. Januar."
+      "label": "Das Konklave läuft im Lambermont. Frist: eine Einigung vor dem 1. Januar, sonst fällt die Regierung."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,12 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Aus dem Lambermont heißt es, die Stimmung sei \"ruhig und diskret\". Ob die Vorsitzenden in die Nacht gehen, ist noch unklar."
+      },
+      {
+        "tekst": "Das Konklave hat um 14 Uhr im Lambermont begonnen, dem Amtssitz von De Wever. Der Ort blieb bis zuletzt geheim."
+      },
       {
         "tekst": "Rousseau am Vorabend des Konklaves: \"Wenn ich falle, fällt auch die Regierung.\" Er verspricht zu kämpfen \"bis zur Erschöpfung\"."
       },
@@ -218,12 +224,6 @@
       },
       {
         "tekst": "Der Premier lädt Vorsitzende und Vizepremiers, auch von Vooruit, für Donnerstag 11 Uhr zu einem neuen Vorschlag. \"Wohl alles oder nichts.\""
-      },
-      {
-        "tekst": "Vooruit kommt zum Treffen, wenn es eingeladen wird, um zu sehen, ob die anderen den Index schützen wollen. Treffen wohl Donnerstag."
-      },
-      {
-        "tekst": "Monitoringkomitee: Bis 2029 sind mindestens 8,4 Milliarden nötig, 700 Millionen mehr als im Juli. Die diskutierten 10 Milliarden reichen."
       }
     ]
   }
