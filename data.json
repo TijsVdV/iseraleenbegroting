@@ -25,8 +25,14 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Het conclaaf zit aan dag twee. Na 7,5 uur praten maandag gingen de vijf voorzitters vandaag om 11 uur verder in de Lambermont. Niemand zegt iets. Zonder akkoord voor 1 januari valt de regering.",
+  "samenvatting": "Twee conclaafdagen in de Lambermont, nog geen akkoord. Dinsdag stopte het overleg rond 18.40 uur, woensdag gaan de vijf voorzitters wellicht in de namiddag verder. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-08",
+      "tekst": "Dag twee eindigt rond 18.40 uur zonder akkoord, als Rousseau zwijgend vertrekt. Woensdag wordt verder gepraat, wellicht in de namiddag.",
+      "bron": "La Libre",
+      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/08/crise-gouvernementale-les-discussions-de-mardi-se-sont-terminees-en-debut-de-soiree-M2FHY3MXQRGNJF3REACPCFHOC4/"
+    },
     {
       "datum": "2026-12-08",
       "tekst": "Dag twee start om 11 uur, een uur later dan gepland. Bij aankomst in de Lambermont houdt iedereen de kiezen op elkaar.",
@@ -92,26 +98,20 @@
       "tekst": "De Wever kondigt in de Kamer een conclaaf aan: een akkoord voor 1 januari, of de partners stellen het einde van de regering vast.",
       "bron": "Trends",
       "url": "https://trends.knack.be/nieuws/live/trends-live/premier-de-wever-zal-conclaaf-organiseren-over-begroting-307973/"
-    },
-    {
-      "datum": "2026-12-03",
-      "tekst": "Het overleg eindigt rond 13.30 uur zonder akkoord: meerdere regeringspartijen gaan niet mee met het nieuwe voorstel van De Wever.",
-      "bron": "Trends",
-      "url": "https://trends.knack.be/nieuws/live/trends-live/premier-de-wever-zal-conclaaf-organiseren-over-begroting-307973/"
     }
   ],
   "volgende": {
-    "datum": "2026-12-08",
-    "label": "Dag twee van het conclaaf loopt sinds 11 uur in de Lambermont. Deadline blijft 1 januari."
+    "datum": "2026-12-09",
+    "label": "Dag drie van het conclaaf, wellicht in de namiddag in de Lambermont. Deadline blijft 1 januari."
   },
-  "weerbericht": "Dag twee: iedereen zwijgt",
+  "weerbericht": "Twee dagen praten, nog geen opklaring",
   "fr": {
-    "weerbericht": "Jour deux : motus et bouche cousue",
-    "samenvatting": "Le conclave en est à son deuxième jour. Après 7h30 lundi, les cinq présidents ont repris aujourd'hui à 11h au Lambermont. Personne ne dit rien. Sans accord avant le 1er janvier, le gouvernement tombe.",
+    "weerbericht": "Deux jours de discussions, pas encore d’éclaircie",
+    "samenvatting": "Deux jours de conclave au Lambermont, toujours pas d'accord. Mardi, les discussions se sont arrêtées vers 18h40 ; les cinq présidents reprennent sans doute mercredi après-midi. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le deuxième jour du conclave est en cours depuis 11h au Lambermont. L'échéance reste le 1er janvier."
+      "label": "Troisième jour du conclave, sans doute l'après-midi au Lambermont. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le deuxième jour se termine vers 18h40 sans accord, quand Rousseau part sans un mot. Reprise mercredi, sans doute l'après-midi."
+      },
       {
         "tekst": "Le deuxième jour commence à 11h, une heure plus tard que prévu. À leur arrivée au Lambermont, personne ne fait de commentaire."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "De Wever annonce un conclave à la Chambre : un accord avant l'échéance du 1er janvier, ou les partenaires constatent la fin du gouvernement."
-      },
-      {
-        "tekst": "La réunion se termine vers 13h30 sans accord : plusieurs partis de la majorité rejettent la nouvelle proposition de De Wever."
       }
     ]
   },
   "de": {
-    "weerbericht": "Tag zwei: Alle schweigen",
-    "samenvatting": "Das Konklave ist bei Tag zwei. Nach 7,5 Stunden am Montag machen die fünf Vorsitzenden heute seit 11 Uhr im Lambermont weiter. Niemand sagt etwas. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
+    "weerbericht": "Zwei Tage Gespräche, noch keine Aufheiterung",
+    "samenvatting": "Zwei Konklavetage im Lambermont, noch keine Einigung. Am Dienstag endete das Treffen gegen 18.40 Uhr; die fünf Vorsitzenden machen wohl Mittwochnachmittag weiter. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Tag zwei des Konklaves läuft seit 11 Uhr im Lambermont. Frist bleibt der 1. Januar."
+      "label": "Tag drei des Konklaves, wohl am Nachmittag im Lambermont. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Tag zwei endet gegen 18.40 Uhr ohne Einigung, als Rousseau wortlos geht. Weiter am Mittwoch, wohl am Nachmittag."
+      },
       {
         "tekst": "Tag zwei beginnt um 11 Uhr, eine Stunde später als geplant. Bei der Ankunft im Lambermont schweigen alle."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "De Wever kündigt in der Kammer ein Konklave an: Einigung vor dem 1. Januar, oder die Partner stellen das Ende der Regierung fest."
-      },
-      {
-        "tekst": "Das Treffen endet gegen 13.30 Uhr ohne Einigung: Mehrere Regierungsparteien lehnen den neuen Vorschlag von De Wever ab."
       }
     ]
   }
