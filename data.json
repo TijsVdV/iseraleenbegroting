@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-08",
+  "bijgewerkt": "2026-12-09",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -32,6 +32,12 @@
       "tekst": "Dag twee eindigt rond 18.40 uur zonder akkoord, als Rousseau zwijgend vertrekt. Woensdag wordt verder gepraat, wellicht in de namiddag.",
       "bron": "La Libre",
       "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/08/crise-gouvernementale-les-discussions-de-mardi-se-sont-terminees-en-debut-de-soiree-M2FHY3MXQRGNJF3REACPCFHOC4/"
+    },
+    {
+      "datum": "2026-12-08",
+      "tekst": "Eerste inhoud lekt uit: in het conclaaf ligt een voorstel om nieuwe staatsbons uit te geven tegen 15 procent roerende voorheffing.",
+      "bron": "Trends",
+      "url": "https://trends.knack.be/nieuws/live/trends-live/regering-overweegt-nieuwe-staatsbons-tegen-15-procent-roerende-voorheffing-307973/"
     },
     {
       "datum": "2026-12-08",
@@ -92,12 +98,6 @@
       "tekst": "Rousseau: \"Als de premier in conclaaf wil, zullen we gaan.\" Vandenbroucke: drie partijen wilden niet onderhandelen op basis van die tabel.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/premier-de-wever-over-begroting-we-gaan-in-conclaaf-tot-de-fin~1796023339820"
-    },
-    {
-      "datum": "2026-12-03",
-      "tekst": "De Wever kondigt in de Kamer een conclaaf aan: een akkoord voor 1 januari, of de partners stellen het einde van de regering vast.",
-      "bron": "Trends",
-      "url": "https://trends.knack.be/nieuws/live/trends-live/premier-de-wever-zal-conclaaf-organiseren-over-begroting-307973/"
     }
   ],
   "volgende": {
@@ -132,6 +132,9 @@
         "tekst": "Le deuxième jour se termine vers 18h40 sans accord, quand Rousseau part sans un mot. Reprise mercredi, sans doute l'après-midi."
       },
       {
+        "tekst": "Premier contenu qui filtre : un projet de nouveaux bons d’État avec un précompte mobilier de 15 % est sur la table du conclave."
+      },
+      {
         "tekst": "Le deuxième jour commence à 11h, une heure plus tard que prévu. À leur arrivée au Lambermont, personne ne fait de commentaire."
       },
       {
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Rousseau : \"Si le Premier veut un conclave, nous irons.\" Vandenbroucke : trois partis refusaient de négocier sur base de ce tableau."
-      },
-      {
-        "tekst": "De Wever annonce un conclave à la Chambre : un accord avant l'échéance du 1er janvier, ou les partenaires constatent la fin du gouvernement."
       }
     ]
   },
@@ -193,6 +193,9 @@
         "tekst": "Tag zwei endet gegen 18.40 Uhr ohne Einigung, als Rousseau wortlos geht. Weiter am Mittwoch, wohl am Nachmittag."
       },
       {
+        "tekst": "Erste Inhalte sickern durch: Im Konklave liegt ein Vorschlag für neue Staatsanleihen mit 15 Prozent Quellensteuer auf dem Tisch."
+      },
+      {
         "tekst": "Tag zwei beginnt um 11 Uhr, eine Stunde später als geplant. Bei der Ankunft im Lambermont schweigen alle."
       },
       {
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Rousseau: \"Wenn der Premier ein Konklave will, gehen wir hin.\" Vandenbroucke: Drei Parteien wollten nicht auf dieser Basis verhandeln."
-      },
-      {
-        "tekst": "De Wever kündigt in der Kammer ein Konklave an: Einigung vor dem 1. Januar, oder die Partner stellen das Ende der Regierung fest."
       }
     ]
   }
