@@ -25,8 +25,14 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Twee conclaafdagen in de Lambermont, nog geen akkoord. Dinsdag stopte het overleg rond 18.40 uur, woensdag gaan de vijf voorzitters wellicht in de namiddag verder. Zonder akkoord voor 1 januari valt de regering.",
+  "samenvatting": "Het conclaaf zit aan dag drie, die twee uur later begon dan gepland. Er is nog geen akkoord. Sommigen hopen op een doorbraak tegen het einde van het weekend. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-09",
+      "tekst": "Dag drie begint twee uur later dan gepland. Op de achtergrond woedt een rel rond CD&V-minister Verlinden, die Mahdi blijft steunen.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-begonnen-mahdi-naar-binnen-in-de-veronderst~1796023339820/"
+    },
     {
       "datum": "2026-12-08",
       "tekst": "Sommige regeringsleden hopen op een akkoord tegen het einde van het weekend. De vicepremiers zouden eind deze week aanschuiven.",
@@ -92,26 +98,20 @@
       "tekst": "Conclaaf start maandag om 14 uur, meldt Le Soir. Plaats en samenstelling nog onbekend. Alle partners behalve N-VA willen het kader herzien.",
       "bron": "Sudinfo",
       "url": "https://kiosknews.app/article/4031ec5989656c50"
-    },
-    {
-      "datum": "2026-12-03",
-      "tekst": "Het conclaaf zou maandag kunnen beginnen, maar details zijn er nog niet. Index en fiscaliteit blijven de grote twistpunten.",
-      "bron": "L'Avenir",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/03/budget-federal-malgre-le-feu-vert-a-un-conclave-ces-dossiers-qui-divisent-toujours-larizona-HD6HQ6MSFVAF7KOPVRF44VUIKU/"
     }
   ],
   "volgende": {
     "datum": "2026-12-09",
-    "label": "Om 14 uur begint dag drie van het conclaaf in de Lambermont. Deadline blijft 1 januari."
+    "label": "Dag drie van het conclaaf loopt in de Lambermont. Deadline blijft 1 januari."
   },
-  "weerbericht": "Twee dagen praten, nog geen opklaring",
+  "weerbericht": "Dag drie: later begonnen, nog geen witte rook",
   "fr": {
-    "weerbericht": "Deux jours de discussions, pas encore d’éclaircie",
-    "samenvatting": "Deux jours de conclave au Lambermont, toujours pas d'accord. Mardi, les discussions se sont arrêtées vers 18h40 ; les cinq présidents reprennent sans doute mercredi après-midi. Sans accord avant le 1er janvier, le gouvernement tombe.",
+    "weerbericht": "Jour trois : démarrage tardif, pas de fumée blanche",
+    "samenvatting": "Le conclave en est à son troisième jour, commencé avec deux heures de retard. Toujours pas d'accord. Certains espèrent une percée d'ici la fin du week-end. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "À 14h débute le troisième jour du conclave au Lambermont. L'échéance reste le 1er janvier."
+      "label": "Le troisième jour du conclave est en cours au Lambermont. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le troisième jour débute deux heures plus tard que prévu. En toile de fond, une polémique autour de la ministre Verlinden (CD&V)."
+      },
       {
         "tekst": "Certains membres du gouvernement espèrent un accord d'ici la fin du week-end. Les vice-Premiers rejoindraient la table en fin de semaine."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le conclave débute lundi à 14h, selon Le Soir. Lieu et composition inconnus. Tous les partenaires sauf la N-VA veulent revoir le cadre."
-      },
-      {
-        "tekst": "Le conclave pourrait débuter lundi, mais aucun détail n'a filtré. L'index et la fiscalité restent les grands points de discorde."
       }
     ]
   },
   "de": {
-    "weerbericht": "Zwei Tage Gespräche, noch keine Aufheiterung",
-    "samenvatting": "Zwei Konklavetage im Lambermont, noch keine Einigung. Am Dienstag endete das Treffen gegen 18.40 Uhr; die fünf Vorsitzenden machen wohl Mittwochnachmittag weiter. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
+    "weerbericht": "Tag drei: später Start, kein weißer Rauch",
+    "samenvatting": "Das Konklave ist bei Tag drei, der zwei Stunden später begann. Noch keine Einigung. Manche hoffen auf einen Durchbruch bis Ende des Wochenendes. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Um 14 Uhr beginnt Tag drei des Konklaves im Lambermont. Frist bleibt der 1. Januar."
+      "label": "Tag drei des Konklaves läuft im Lambermont. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Tag drei beginnt zwei Stunden später als geplant. Im Hintergrund tobt ein Streit um CD&V-Ministerin Verlinden, die Mahdi weiter stützt."
+      },
       {
         "tekst": "Manche Regierungsmitglieder hoffen auf eine Einigung bis Ende des Wochenendes. Die Vizepremiers sollen Ende der Woche dazukommen."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Das Konklave beginnt Montag um 14 Uhr, meldet Le Soir. Ort und Besetzung sind noch offen. Alle Partner außer N-VA wollen den Rahmen ändern."
-      },
-      {
-        "tekst": "Das Konklave könnte am Montag beginnen, Details gibt es noch keine. Index und Steuern bleiben die großen Streitpunkte."
       }
     ]
   }
