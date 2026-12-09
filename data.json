@@ -29,6 +29,12 @@
   "tijdlijn": [
     {
       "datum": "2026-12-08",
+      "tekst": "Sommige regeringsleden hopen op een akkoord tegen het einde van het weekend. De vicepremiers zouden eind deze week aanschuiven.",
+      "bron": "21News",
+      "url": "https://www.21news.be/les-negociations-budgetaires-federales-marquent-une-pause-jusqua-mercredi/"
+    },
+    {
+      "datum": "2026-12-08",
       "tekst": "Dag twee eindigt rond 18.40 uur zonder akkoord, als Rousseau zwijgend vertrekt. Woensdag wordt verder gepraat, wellicht in de namiddag.",
       "bron": "La Libre",
       "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/08/crise-gouvernementale-les-discussions-de-mardi-se-sont-terminees-en-debut-de-soiree-M2FHY3MXQRGNJF3REACPCFHOC4/"
@@ -92,17 +98,11 @@
       "tekst": "Het conclaaf zou maandag kunnen beginnen, maar details zijn er nog niet. Index en fiscaliteit blijven de grote twistpunten.",
       "bron": "L'Avenir",
       "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/03/budget-federal-malgre-le-feu-vert-a-un-conclave-ces-dossiers-qui-divisent-toujours-larizona-HD6HQ6MSFVAF7KOPVRF44VUIKU/"
-    },
-    {
-      "datum": "2026-12-03",
-      "tekst": "Rousseau: \"Als de premier in conclaaf wil, zullen we gaan.\" Vandenbroucke: drie partijen wilden niet onderhandelen op basis van die tabel.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/premier-de-wever-over-begroting-we-gaan-in-conclaaf-tot-de-fin~1796023339820"
     }
   ],
   "volgende": {
     "datum": "2026-12-09",
-    "label": "Dag drie van het conclaaf, wellicht in de namiddag in de Lambermont. Deadline blijft 1 januari."
+    "label": "Om 14 uur begint dag drie van het conclaaf in de Lambermont. Deadline blijft 1 januari."
   },
   "weerbericht": "Twee dagen praten, nog geen opklaring",
   "fr": {
@@ -111,7 +111,7 @@
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Troisième jour du conclave, sans doute l'après-midi au Lambermont. L'échéance reste le 1er janvier."
+      "label": "À 14h débute le troisième jour du conclave au Lambermont. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Certains membres du gouvernement espèrent un accord d'ici la fin du week-end. Les vice-Premiers rejoindraient la table en fin de semaine."
+      },
       {
         "tekst": "Le deuxième jour se termine vers 18h40 sans accord, quand Rousseau part sans un mot. Reprise mercredi, sans doute l'après-midi."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Le conclave pourrait débuter lundi, mais aucun détail n'a filtré. L'index et la fiscalité restent les grands points de discorde."
-      },
-      {
-        "tekst": "Rousseau : \"Si le Premier veut un conclave, nous irons.\" Vandenbroucke : trois partis refusaient de négocier sur base de ce tableau."
       }
     ]
   },
@@ -172,7 +172,7 @@
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Tag drei des Konklaves, wohl am Nachmittag im Lambermont. Frist bleibt der 1. Januar."
+      "label": "Um 14 Uhr beginnt Tag drei des Konklaves im Lambermont. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Manche Regierungsmitglieder hoffen auf eine Einigung bis Ende des Wochenendes. Die Vizepremiers sollen Ende der Woche dazukommen."
+      },
       {
         "tekst": "Tag zwei endet gegen 18.40 Uhr ohne Einigung, als Rousseau wortlos geht. Weiter am Mittwoch, wohl am Nachmittag."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Das Konklave könnte am Montag beginnen, Details gibt es noch keine. Index und Steuern bleiben die großen Streitpunkte."
-      },
-      {
-        "tekst": "Rousseau: \"Wenn der Premier ein Konklave will, gehen wir hin.\" Vandenbroucke: Drei Parteien wollten nicht auf dieser Basis verhandeln."
       }
     ]
   }
