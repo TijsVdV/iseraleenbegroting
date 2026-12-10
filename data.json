@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-09",
+  "bijgewerkt": "2026-12-10",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -25,8 +25,20 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Het conclaaf zit aan dag drie, die twee uur later begon dan gepland. Er is nog geen akkoord. Sommigen hopen op een doorbraak tegen het einde van het weekend. Zonder akkoord voor 1 januari valt de regering.",
+  "samenvatting": "De Wever legde op dag drie een nieuw begrotingsvoorstel op tafel. Er werd tot 2 uur 's nachts over gepraat, zonder akkoord. Rousseau zegt dat ze blijven proberen. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-10",
+      "tekst": "Overleg rond 2 uur 's nachts afgelopen. Rousseau: \"Een akkoord is nog niet gelukt, maar we blijven proberen.\" Vrijdag wellicht verder.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsoverleg-om-2-uur-vannacht-afgelopen-rousseau-akkoor~1796023339820/"
+    },
+    {
+      "datum": "2026-12-09",
+      "tekst": "Op dag drie legt De Wever een nieuw begrotingsvoorstel op tafel, na twee dagen opmerkingen lijn per lijn op het vorige.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsoverleg-om-2-uur-vannacht-afgelopen-rousseau-akkoor~1796023339820/"
+    },
     {
       "datum": "2026-12-09",
       "tekst": "Dag drie begint twee uur later dan gepland. Op de achtergrond woedt een rel rond CD&V-minister Verlinden, die Mahdi blijft steunen.",
@@ -86,32 +98,20 @@
       "tekst": "Conclaaf met enkel de vijf partijvoorzitters, ergens in Brussel, zonder overnachtingen en met gsm op zak. De exacte plek ligt nog niet vast.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-start-maandag-om-14-uur-rousseau-kans-op-a~1796023339820"
-    },
-    {
-      "datum": "2026-12-05",
-      "tekst": "VRT bevestigt: het conclaaf start maandag om 14 uur. Rousseau: \"De kans op een akkoord is klein, maar we moeten ze grijpen.\"",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-start-maandag-om-14-uur~1796023339820"
-    },
-    {
-      "datum": "2026-12-04",
-      "tekst": "Conclaaf start maandag om 14 uur, meldt Le Soir. Plaats en samenstelling nog onbekend. Alle partners behalve N-VA willen het kader herzien.",
-      "bron": "Sudinfo",
-      "url": "https://kiosknews.app/article/4031ec5989656c50"
     }
   ],
   "volgende": {
-    "datum": "2026-12-09",
-    "label": "Dag drie van het conclaaf loopt in de Lambermont. Deadline blijft 1 januari."
+    "datum": "2026-12-11",
+    "label": "Het conclaaf gaat wellicht vrijdag verder, over het nieuwe voorstel van De Wever. Deadline blijft 1 januari."
   },
-  "weerbericht": "Dag drie: later begonnen, nog geen witte rook",
+  "weerbericht": "Nieuw voorstel, lange nacht, nog geen akkoord",
   "fr": {
-    "weerbericht": "Jour trois : démarrage tardif, pas de fumée blanche",
-    "samenvatting": "Le conclave en est à son troisième jour, commencé avec deux heures de retard. Toujours pas d'accord. Certains espèrent une percée d'ici la fin du week-end. Sans accord avant le 1er janvier, le gouvernement tombe.",
+    "weerbericht": "Nouvelle proposition, longue nuit, pas d’accord",
+    "samenvatting": "Au troisième jour, De Wever a déposé une nouvelle proposition budgétaire. Discussions jusqu'à 2h du matin, sans accord. Rousseau dit qu'on continue d'essayer. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le troisième jour du conclave est en cours au Lambermont. L'échéance reste le 1er janvier."
+      "label": "Le conclave reprend sans doute vendredi, sur la nouvelle proposition de De Wever. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,12 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Les discussions s'achèvent vers 2h du matin. Rousseau : \"Pas encore d'accord, mais on continue d'essayer.\" Reprise sans doute vendredi."
+      },
+      {
+        "tekst": "Au troisième jour, De Wever dépose une nouvelle proposition budgétaire, après deux jours de remarques ligne par ligne sur la précédente."
+      },
       {
         "tekst": "Le troisième jour débute deux heures plus tard que prévu. En toile de fond, une polémique autour de la ministre Verlinden (CD&V)."
       },
@@ -157,22 +163,16 @@
       },
       {
         "tekst": "Conclave avec les cinq présidents de parti seulement, quelque part à Bruxelles, sans nuitées et GSM en poche. Lieu exact pas encore fixé."
-      },
-      {
-        "tekst": "La VRT confirme : le conclave débute lundi à 14h. Rousseau : \"Les chances d'accord sont minces, mais il faut les saisir.\""
-      },
-      {
-        "tekst": "Le conclave débute lundi à 14h, selon Le Soir. Lieu et composition inconnus. Tous les partenaires sauf la N-VA veulent revoir le cadre."
       }
     ]
   },
   "de": {
-    "weerbericht": "Tag drei: später Start, kein weißer Rauch",
-    "samenvatting": "Das Konklave ist bei Tag drei, der zwei Stunden später begann. Noch keine Einigung. Manche hoffen auf einen Durchbruch bis Ende des Wochenendes. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
+    "weerbericht": "Neuer Vorschlag, lange Nacht, keine Einigung",
+    "samenvatting": "An Tag drei legte De Wever einen neuen Haushaltsvorschlag vor. Gesprochen wurde bis 2 Uhr nachts, ohne Einigung. Rousseau sagt, man versuche es weiter. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Tag drei des Konklaves läuft im Lambermont. Frist bleibt der 1. Januar."
+      "label": "Das Konklave geht wohl Freitag weiter, über den neuen Vorschlag von De Wever. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,12 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Gespräche gegen 2 Uhr nachts beendet. Rousseau: \"Eine Einigung ist noch nicht gelungen, aber wir versuchen es weiter.\" Wohl Freitag weiter."
+      },
+      {
+        "tekst": "An Tag drei legt De Wever einen neuen Haushaltsvorschlag vor, nach zwei Tagen Anmerkungen Zeile für Zeile zum vorherigen."
+      },
       {
         "tekst": "Tag drei beginnt zwei Stunden später als geplant. Im Hintergrund tobt ein Streit um CD&V-Ministerin Verlinden, die Mahdi weiter stützt."
       },
@@ -218,12 +224,6 @@
       },
       {
         "tekst": "Konklave nur mit den fünf Parteivorsitzenden, irgendwo in Brüssel, ohne Übernachtung und mit Handy. Der genaue Ort steht noch nicht fest."
-      },
-      {
-        "tekst": "VRT bestätigt: Das Konklave beginnt Montag um 14 Uhr. Rousseau: \"Die Chance auf eine Einigung ist klein, aber wir müssen sie nutzen.\""
-      },
-      {
-        "tekst": "Das Konklave beginnt Montag um 14 Uhr, meldet Le Soir. Ort und Besetzung sind noch offen. Alle Partner außer N-VA wollen den Rahmen ändern."
       }
     ]
   }
