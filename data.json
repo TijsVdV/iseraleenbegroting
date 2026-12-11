@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-10",
+  "bijgewerkt": "2026-12-11",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -27,6 +27,12 @@
   "paleisbezoeken": 5,
   "samenvatting": "Na drie conclaafdagen en een nieuw voorstel van De Wever is er nog geen akkoord. Vooruit vindt het voorstel onvoldoende, vooral rond de index. Vrijdag gaat het overleg verder. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-10",
+      "tekst": "In de Kamer hoopt De Wever op een doorbraak dit weekend, maar hij geeft geen details over zijn nieuwe voorstel.",
+      "bron": "Business AM",
+      "url": "https://businessam.be/de-wever-hoopt-dit-weekend-op-doorbraak-in-begrotingsonderhandelingen-maar-weigert-details-te-geven-over-meest-recente-voorstellen"
+    },
     {
       "datum": "2026-12-10",
       "tekst": "Vooruit vindt het nieuwe voorstel nog onvoldoende. De index blijft het knelpunt; zorg en pensioenen mogen de rekening niet betalen.",
@@ -92,17 +98,11 @@
       "tekst": "Het conclaaf is om 14 uur begonnen in de Lambermont, de ambtswoning van De Wever. De locatie bleef tot het laatste moment geheim.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/begrotingsconclaaf-gaat-van-start-ambtswoning-de-wever-2026-12-07"
-    },
-    {
-      "datum": "2026-12-06",
-      "tekst": "Rousseau op de vooravond van het conclaaf: \"Als ik val, valt de regering ook.\" Hij belooft te vechten \"tot de uitputting\".",
-      "bron": "La Libre",
-      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA/"
     }
   ],
   "volgende": {
     "datum": "2026-12-11",
-    "label": "Vrijdag gaat het conclaaf verder in Lambermont, over het nieuwe voorstel van De Wever. Deadline blijft 1 januari."
+    "label": "Vandaag om 15 uur gaat het conclaaf verder, over het nieuwe voorstel van De Wever. Deadline blijft 1 januari."
   },
   "weerbericht": "Nieuw voorstel, lange nacht, nog geen akkoord",
   "fr": {
@@ -111,7 +111,7 @@
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le conclave reprend vendredi au Lambermont, sur la nouvelle proposition de De Wever. L'échéance reste le 1er janvier."
+      "label": "Le conclave reprend aujourd'hui à 15 heures, sur la nouvelle proposition de De Wever. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "À la Chambre, De Wever espère une percée ce week-end, mais ne donne aucun détail sur sa nouvelle proposition."
+      },
       {
         "tekst": "Vooruit juge la nouvelle proposition encore insuffisante. L'index reste le point dur, et soins et pensions ne doivent pas payer l'addition."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Le conclave a débuté à 14h au Lambermont, la résidence officielle de De Wever. Le lieu est resté secret jusqu'au dernier moment."
-      },
-      {
-        "tekst": "Rousseau à la veille du conclave : \"Si je tombe, le gouvernement tombera aussi.\" Il promet de se battre \"jusqu'à l'épuisement\"."
       }
     ]
   },
@@ -172,7 +172,7 @@
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Freitag geht das Konklave im Lambermont weiter, über den neuen Vorschlag von De Wever. Frist bleibt der 1. Januar."
+      "label": "Heute um 15 Uhr geht das Konklave weiter, über den neuen Vorschlag von De Wever. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "In der Kammer hofft De Wever auf einen Durchbruch am Wochenende, nennt aber keine Details zu seinem neuen Vorschlag."
+      },
       {
         "tekst": "Vooruit hält den neuen Vorschlag für unzureichend. Der Index bleibt der Knackpunkt, und Pflege und Renten sollen nicht die Rechnung zahlen."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Das Konklave hat um 14 Uhr im Lambermont begonnen, dem Amtssitz von De Wever. Der Ort blieb bis zuletzt geheim."
-      },
-      {
-        "tekst": "Rousseau am Vorabend des Konklaves: \"Wenn ich falle, fällt auch die Regierung.\" Er verspricht zu kämpfen \"bis zur Erschöpfung\"."
       }
     ]
   }
