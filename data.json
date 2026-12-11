@@ -28,6 +28,12 @@
   "samenvatting": "Na drie conclaafdagen en een nieuw voorstel van De Wever is er nog geen akkoord. Vooruit vindt het voorstel onvoldoende, vooral rond de index. Vrijdag gaat het overleg verder. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
     {
+      "datum": "2026-12-11",
+      "tekst": "Overleg hervat om 15 uur. Volgens RTBF is niet zeker dat het een echt conclaaf wordt waarin men pas stopt bij een akkoord.",
+      "bron": "RTBF",
+      "url": "https://rtbf.be/article/crise-gouvernementale-l-arizona-reprendra-ses-negociations-budgetaires-ce-vendredi-a-15-heures-sans-garantie-d-accord-11828513"
+    },
+    {
       "datum": "2026-12-10",
       "tekst": "In de Kamer hoopt De Wever op een doorbraak dit weekend, maar hij geeft geen details over zijn nieuwe voorstel.",
       "bron": "Business AM",
@@ -92,12 +98,6 @@
       "tekst": "Uit de Lambermont klinkt het dat de sfeer \"sereen en discreet\" is. Of de voorzitters de nacht ingaan, is nog onduidelijk.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-begonnen-mahdi-naar-binnen-in-de-veronderst~1796023339820"
-    },
-    {
-      "datum": "2026-12-07",
-      "tekst": "Het conclaaf is om 14 uur begonnen in de Lambermont, de ambtswoning van De Wever. De locatie bleef tot het laatste moment geheim.",
-      "bron": "BRUZZ",
-      "url": "https://www.bruzz.be/actua/politiek/begrotingsconclaaf-gaat-van-start-ambtswoning-de-wever-2026-12-07"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Reprise à 15 heures. Selon la RTBF, rien ne garantit un vrai conclave où l'on ne se sépare qu'une fois l'accord conclu."
+      },
       {
         "tekst": "À la Chambre, De Wever espère une percée ce week-end, mais ne donne aucun détail sur sa nouvelle proposition."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Au Lambermont, l'ambiance serait \"sereine et discrète\". On ne sait pas encore si les présidents iront jusque dans la nuit."
-      },
-      {
-        "tekst": "Le conclave a débuté à 14h au Lambermont, la résidence officielle de De Wever. Le lieu est resté secret jusqu'au dernier moment."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Gespräche ab 15 Uhr. Laut RTBF ist nicht sicher, dass es ein echtes Konklave wird, das erst mit einer Einigung endet."
+      },
       {
         "tekst": "In der Kammer hofft De Wever auf einen Durchbruch am Wochenende, nennt aber keine Details zu seinem neuen Vorschlag."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Aus dem Lambermont heißt es, die Stimmung sei \"ruhig und diskret\". Ob die Vorsitzenden in die Nacht gehen, ist noch unklar."
-      },
-      {
-        "tekst": "Das Konklave hat um 14 Uhr im Lambermont begonnen, dem Amtssitz von De Wever. Der Ort blieb bis zuletzt geheim."
       }
     ]
   }
