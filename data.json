@@ -29,6 +29,12 @@
   "tijdlijn": [
     {
       "datum": "2026-12-11",
+      "tekst": "Dag 4 van het conclaaf begint om 15 uur in Lambermont. De Wever gaat binnen zonder iets tegen de pers te zeggen.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-staat-voor-make-or-breakmoment-dit-weekend~1796023339820"
+    },
+    {
+      "datum": "2026-12-11",
       "tekst": "Overleg hervat om 15 uur. Volgens RTBF is niet zeker dat het een echt conclaaf wordt waarin men pas stopt bij een akkoord.",
       "bron": "RTBF",
       "url": "https://rtbf.be/article/crise-gouvernementale-l-arizona-reprendra-ses-negociations-budgetaires-ce-vendredi-a-15-heures-sans-garantie-d-accord-11828513"
@@ -92,26 +98,20 @@
       "tekst": "Dag één eindigt rond 21.30 uur, na 7,5 uur praten. Mahdi: \"Er is nog niets gewonnen of verloren.\" Dinsdag om 10 uur verder.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/begrotingsconclaaf-arizona-partijvoorzitters-hervatten-overleg-na-lange-eerste-dag-2026-12-08"
-    },
-    {
-      "datum": "2026-12-07",
-      "tekst": "Uit de Lambermont klinkt het dat de sfeer \"sereen en discreet\" is. Of de voorzitters de nacht ingaan, is nog onduidelijk.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-begonnen-mahdi-naar-binnen-in-de-veronderst~1796023339820"
     }
   ],
   "volgende": {
     "datum": "2026-12-11",
-    "label": "Vandaag om 15 uur gaat het conclaaf verder, over het nieuwe voorstel van De Wever. Deadline blijft 1 januari."
+    "label": "Het conclaaf loopt. Volgens De Tijd blijven de voorzitters zitten tot er een akkoord is. Deadline blijft 1 januari."
   },
-  "weerbericht": "Nieuw voorstel, lange nacht, nog geen akkoord",
+  "weerbericht": "Conclaaf weer bezig, nog geen akkoord",
   "fr": {
-    "weerbericht": "Nouvelle proposition, longue nuit, pas d’accord",
+    "weerbericht": "Le conclave a repris, toujours pas d'accord",
     "samenvatting": "Après trois jours de conclave et une nouvelle proposition de De Wever, toujours pas d'accord. Vooruit la juge insuffisante, surtout sur l'index. Les discussions reprennent vendredi. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le conclave reprend aujourd'hui à 15 heures, sur la nouvelle proposition de De Wever. L'échéance reste le 1er janvier."
+      "label": "Le conclave est en cours. Selon De Tijd, les présidents restent jusqu'à un accord. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le 4e jour du conclave débute à 15 heures au Lambermont. De Wever entre sans dire un mot à la presse."
+      },
       {
         "tekst": "Reprise à 15 heures. Selon la RTBF, rien ne garantit un vrai conclave où l'on ne se sépare qu'une fois l'accord conclu."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le premier jour se termine vers 21h30, après 7h30 de discussions. Mahdi : \"Rien n'est encore gagné ou perdu.\" Reprise mardi à 10h."
-      },
-      {
-        "tekst": "Au Lambermont, l'ambiance serait \"sereine et discrète\". On ne sait pas encore si les présidents iront jusque dans la nuit."
       }
     ]
   },
   "de": {
-    "weerbericht": "Neuer Vorschlag, lange Nacht, keine Einigung",
+    "weerbericht": "Konklave läuft wieder, noch keine Einigung",
     "samenvatting": "Nach drei Konklavetagen und einem neuen Vorschlag von De Wever gibt es noch keine Einigung. Vooruit hält ihn für unzureichend, vor allem beim Index. Freitag geht es weiter. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Heute um 15 Uhr geht das Konklave weiter, über den neuen Vorschlag von De Wever. Frist bleibt der 1. Januar."
+      "label": "Das Konklave läuft. Laut De Tijd bleiben die Vorsitzenden bis zu einer Einigung. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Tag 4 des Konklaves beginnt um 15 Uhr im Lambermont. De Wever geht hinein, ohne mit der Presse zu sprechen."
+      },
       {
         "tekst": "Gespräche ab 15 Uhr. Laut RTBF ist nicht sicher, dass es ein echtes Konklave wird, das erst mit einer Einigung endet."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Tag eins endet gegen 21.30 Uhr nach 7,5 Stunden. Mahdi: \"Noch ist nichts gewonnen oder verloren.\" Weiter am Dienstag um 10 Uhr."
-      },
-      {
-        "tekst": "Aus dem Lambermont heißt es, die Stimmung sei \"ruhig und diskret\". Ob die Vorsitzenden in die Nacht gehen, ist noch unklar."
       }
     ]
   }
