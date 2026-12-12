@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-11",
+  "bijgewerkt": "2026-12-12",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -25,8 +25,14 @@
   "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Na drie conclaafdagen en een nieuw voorstel van De Wever is er nog geen akkoord. Vooruit vindt het voorstel onvoldoende, vooral rond de index. Vrijdag gaat het overleg verder. Zonder akkoord voor 1 januari valt de regering.",
+  "samenvatting": "Na vier conclaafdagen is er nog geen akkoord. MR en Vooruit zeiden opnieuw nee tegen het voorstel van De Wever en het is onduidelijk hoe het verder moet. Zonder akkoord voor 1 januari valt de regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-11",
+      "tekst": "Dag 4 gaat de nacht in, De Wever schakelt over op bilaterale gesprekken. MR en Vooruit zeggen opnieuw nee tegen zijn voorstel.",
+      "bron": "VRT NWS",
+      "url": "https://www.vrt.be/vrtnws/nl/liveblog/mr-en-vooruit-zeggen-nee-tegen-voorstel-van-de-wever-niet-duide~1796023339820/"
+    },
     {
       "datum": "2026-12-11",
       "tekst": "Dag 4 van het conclaaf begint om 15 uur in Lambermont. De Wever gaat binnen zonder iets tegen de pers te zeggen.",
@@ -92,26 +98,20 @@
       "tekst": "Dag twee start om 11 uur, een uur later dan gepland. Bij aankomst in de Lambermont houdt iedereen de kiezen op elkaar.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/partijvoorzitters-en-premier-komen-om-11-uur-weer-samen-mahdi-~1796023339820"
-    },
-    {
-      "datum": "2026-12-07",
-      "tekst": "Dag één eindigt rond 21.30 uur, na 7,5 uur praten. Mahdi: \"Er is nog niets gewonnen of verloren.\" Dinsdag om 10 uur verder.",
-      "bron": "BRUZZ",
-      "url": "https://www.bruzz.be/actua/politiek/begrotingsconclaaf-arizona-partijvoorzitters-hervatten-overleg-na-lange-eerste-dag-2026-12-08"
     }
   ],
   "volgende": {
-    "datum": "2026-12-11",
-    "label": "Het conclaaf loopt. Volgens De Tijd blijven de voorzitters zitten tot er een akkoord is. Deadline blijft 1 januari."
+    "datum": "2026-12-12",
+    "label": "Na het nieuwe nee van MR en Vooruit is niet duidelijk hoe het verder moet. Deadline blijft 1 januari."
   },
-  "weerbericht": "Conclaaf weer bezig, nog geen akkoord",
+  "weerbericht": "MR en Vooruit zeggen opnieuw nee",
   "fr": {
-    "weerbericht": "Le conclave a repris, toujours pas d'accord",
-    "samenvatting": "Après trois jours de conclave et une nouvelle proposition de De Wever, toujours pas d'accord. Vooruit la juge insuffisante, surtout sur l'index. Les discussions reprennent vendredi. Sans accord avant le 1er janvier, le gouvernement tombe.",
+    "weerbericht": "MR et Vooruit disent à nouveau non",
+    "samenvatting": "Après quatre jours de conclave, toujours pas d'accord. Le MR et Vooruit ont de nouveau dit non à la proposition de De Wever et la suite reste floue. Sans accord avant le 1er janvier, le gouvernement tombe.",
     "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le conclave est en cours. Selon De Tijd, les présidents restent jusqu'à un accord. L'échéance reste le 1er janvier."
+      "label": "Après le nouveau non du MR et de Vooruit, la suite n'est pas claire. L'échéance reste le 1er janvier."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le 4e jour se prolonge dans la nuit, De Wever passe aux bilatérales. MR et Vooruit disent à nouveau non à sa proposition."
+      },
       {
         "tekst": "Le 4e jour du conclave débute à 15 heures au Lambermont. De Wever entre sans dire un mot à la presse."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le deuxième jour commence à 11h, une heure plus tard que prévu. À leur arrivée au Lambermont, personne ne fait de commentaire."
-      },
-      {
-        "tekst": "Le premier jour se termine vers 21h30, après 7h30 de discussions. Mahdi : \"Rien n'est encore gagné ou perdu.\" Reprise mardi à 10h."
       }
     ]
   },
   "de": {
-    "weerbericht": "Konklave läuft wieder, noch keine Einigung",
-    "samenvatting": "Nach drei Konklavetagen und einem neuen Vorschlag von De Wever gibt es noch keine Einigung. Vooruit hält ihn für unzureichend, vor allem beim Index. Freitag geht es weiter. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
+    "weerbericht": "MR und Vooruit sagen erneut Nein",
+    "samenvatting": "Nach vier Konklavetagen gibt es noch keine Einigung. MR und Vooruit sagten erneut Nein zum Vorschlag von De Wever, wie es weitergeht, ist unklar. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
     "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Das Konklave läuft. Laut De Tijd bleiben die Vorsitzenden bis zu einer Einigung. Frist bleibt der 1. Januar."
+      "label": "Nach dem erneuten Nein von MR und Vooruit ist unklar, wie es weitergeht. Frist bleibt der 1. Januar."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Tag 4 dauert bis in die Nacht, De Wever wechselt zu Einzelgesprächen. MR und Vooruit sagen erneut Nein zu seinem Vorschlag."
+      },
       {
         "tekst": "Tag 4 des Konklaves beginnt um 15 Uhr im Lambermont. De Wever geht hinein, ohne mit der Presse zu sprechen."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Tag zwei beginnt um 11 Uhr, eine Stunde später als geplant. Bei der Ankunft im Lambermont schweigen alle."
-      },
-      {
-        "tekst": "Tag eins endet gegen 21.30 Uhr nach 7,5 Stunden. Mahdi: \"Noch ist nichts gewonnen oder verloren.\" Weiter am Dienstag um 10 Uhr."
       }
     ]
   }
