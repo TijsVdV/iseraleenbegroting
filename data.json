@@ -21,12 +21,18 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 95,
-  "lourdesReden": "MR en Vooruit zeiden nee, het conclaaf strandde en De Wever biedt zijn ontslag aan.",
+  "lourdes": 100,
+  "lourdesReden": "De koning heeft het ontslag aanvaard. Deze regering maakt geen begroting meer.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
-  "paleisbezoeken": 5,
-  "samenvatting": "Na vier conclaafdagen is er geen akkoord: MR en Vooruit zeiden nee tegen het laatste voorstel. De Wever biedt zaterdag om 13 uur zijn ontslag aan bij de koning.",
+  "paleisbezoeken": 6,
+  "samenvatting": "Het conclaaf strandde op een nee van MR en Vooruit. Zaterdag aanvaardde de koning het ontslag van De Wever: de regering is gevallen en in lopende zaken. Er komt geen begroting van deze regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-12",
+      "tekst": "Na bijna twee uur op het paleis aanvaardt de koning het ontslag van De Wever. De regering is in lopende zaken.",
+      "bron": "RTBF",
+      "url": "https://www.rtbf.be/article/direct-le-roi-a-accepte-la-demission-de-bart-de-wever-le-gouvernement-federal-est-en-affaires-courantes-11829166"
+    },
     {
       "datum": "2026-12-12",
       "tekst": "Geen akkoord na het conclaaf. De Wever meldt zijn ministers dat hij om 13 uur zijn ontslag aanbiedt aan de koning.",
@@ -92,26 +98,20 @@
       "tekst": "Dag twee eindigt rond 18.40 uur zonder akkoord, als Rousseau zwijgend vertrekt. Woensdag wordt verder gepraat, wellicht in de namiddag.",
       "bron": "La Libre",
       "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/08/crise-gouvernementale-les-discussions-de-mardi-se-sont-terminees-en-debut-de-soiree-M2FHY3MXQRGNJF3REACPCFHOC4/"
-    },
-    {
-      "datum": "2026-12-08",
-      "tekst": "Eerste inhoud lekt uit: in het conclaaf ligt een voorstel om nieuwe staatsbons uit te geven tegen 15 procent roerende voorheffing.",
-      "bron": "Trends",
-      "url": "https://trends.knack.be/nieuws/live/trends-live/regering-overweegt-nieuwe-staatsbons-tegen-15-procent-roerende-voorheffing-307973/"
     }
   ],
   "volgende": {
-    "datum": "2026-12-12",
-    "label": "Om 13 uur biedt De Wever zijn ontslag aan bij de koning. Wat de koning beslist, is nog niet bekend."
+    "datum": "2026-12-14",
+    "label": "De regering is in lopende zaken. Hoe het verder moet, is nog niet bekend."
   },
-  "weerbericht": "Conclaaf mislukt, De Wever biedt ontslag aan",
+  "weerbericht": "Regering gevallen, lopende zaken",
   "fr": {
-    "weerbericht": "Échec du conclave, De Wever présente sa démission",
-    "samenvatting": "Après quatre jours de conclave, pas d'accord : le MR et Vooruit ont dit non à la dernière proposition. De Wever présente sa démission au Roi samedi à 13 heures.",
-    "lourdesReden": "Le MR et Vooruit ont dit non, le conclave a échoué et De Wever présente sa démission.",
+    "weerbericht": "Gouvernement tombé, affaires courantes",
+    "samenvatting": "Le conclave a échoué sur un non du MR et de Vooruit. Samedi, le Roi a accepté la démission de De Wever : le gouvernement est tombé et en affaires courantes. Ce gouvernement ne fera pas de budget.",
+    "lourdesReden": "Le Roi a accepté la démission. Ce gouvernement ne fera plus de budget.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "À 13 heures, De Wever présente sa démission au Roi. La décision du Roi n'est pas encore connue."
+      "label": "Le gouvernement est en affaires courantes. La suite n'est pas encore connue."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Après près de deux heures au Palais, le Roi accepte la démission de De Wever. Le gouvernement est en affaires courantes."
+      },
       {
         "tekst": "Pas d'accord au conclave. De Wever informe ses ministres qu'il présente sa démission au Roi à 13 heures."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le deuxième jour se termine vers 18h40 sans accord, quand Rousseau part sans un mot. Reprise mercredi, sans doute l'après-midi."
-      },
-      {
-        "tekst": "Premier contenu qui filtre : un projet de nouveaux bons d’État avec un précompte mobilier de 15 % est sur la table du conclave."
       }
     ]
   },
   "de": {
-    "weerbericht": "Konklave gescheitert, De Wever bietet Rücktritt an",
-    "samenvatting": "Nach vier Konklavetagen gibt es keine Einigung: MR und Vooruit sagten Nein zum letzten Vorschlag. De Wever bietet am Samstag um 13 Uhr dem König seinen Rücktritt an.",
-    "lourdesReden": "MR und Vooruit sagten Nein, das Konklave scheiterte und De Wever bietet seinen Rücktritt an.",
+    "weerbericht": "Regierung gestürzt, geschäftsführend",
+    "samenvatting": "Das Konklave scheiterte am Nein von MR und Vooruit. Am Samstag nahm der König den Rücktritt von De Wever an: Die Regierung ist gestürzt und geschäftsführend. Von ihr kommt kein Haushalt.",
+    "lourdesReden": "Der König hat den Rücktritt angenommen. Diese Regierung macht keinen Haushalt mehr.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Um 13 Uhr bietet De Wever dem König seinen Rücktritt an. Was der König entscheidet, ist noch offen."
+      "label": "Die Regierung ist geschäftsführend. Wie es weitergeht, ist noch nicht bekannt."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Nach fast zwei Stunden im Palast nimmt der König den Rücktritt von De Wever an. Die Regierung ist geschäftsführend."
+      },
       {
         "tekst": "Keine Einigung im Konklave. De Wever teilt seinen Ministern mit, dass er um 13 Uhr dem König seinen Rücktritt anbietet."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Tag zwei endet gegen 18.40 Uhr ohne Einigung, als Rousseau wortlos geht. Weiter am Mittwoch, wohl am Nachmittag."
-      },
-      {
-        "tekst": "Erste Inhalte sickern durch: Im Konklave liegt ein Vorschlag für neue Staatsanleihen mit 15 Prozent Quellensteuer auf dem Tisch."
       }
     ]
   }
