@@ -21,12 +21,18 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 80,
-  "lourdesReden": "Vooruit ziet een stap in zijn richting, maar de stoel bleef leeg. Woensdag volgt een nieuwe poging.",
+  "lourdes": 95,
+  "lourdesReden": "MR en Vooruit zeiden nee, het conclaaf strandde en De Wever biedt zijn ontslag aan.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 5,
-  "samenvatting": "Na vier conclaafdagen is er nog geen akkoord. MR en Vooruit zeiden opnieuw nee tegen het voorstel van De Wever en het is onduidelijk hoe het verder moet. Zonder akkoord voor 1 januari valt de regering.",
+  "samenvatting": "Na vier conclaafdagen is er geen akkoord: MR en Vooruit zeiden nee tegen het laatste voorstel. De Wever biedt zaterdag om 13 uur zijn ontslag aan bij de koning.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-12",
+      "tekst": "Geen akkoord na het conclaaf. De Wever meldt zijn ministers dat hij om 13 uur zijn ontslag aanbiedt aan de koning.",
+      "bron": "RTBF",
+      "url": "https://rtbf.be/article/bart-de-wever-se-rend-au-palais-a-13h-la-chute-du-gouvernement-federal-11829166"
+    },
     {
       "datum": "2026-12-11",
       "tekst": "Dag 4 gaat de nacht in, De Wever schakelt over op bilaterale gesprekken. MR en Vooruit zeggen opnieuw nee tegen zijn voorstel.",
@@ -92,26 +98,20 @@
       "tekst": "Eerste inhoud lekt uit: in het conclaaf ligt een voorstel om nieuwe staatsbons uit te geven tegen 15 procent roerende voorheffing.",
       "bron": "Trends",
       "url": "https://trends.knack.be/nieuws/live/trends-live/regering-overweegt-nieuwe-staatsbons-tegen-15-procent-roerende-voorheffing-307973/"
-    },
-    {
-      "datum": "2026-12-08",
-      "tekst": "Dag twee start om 11 uur, een uur later dan gepland. Bij aankomst in de Lambermont houdt iedereen de kiezen op elkaar.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/partijvoorzitters-en-premier-komen-om-11-uur-weer-samen-mahdi-~1796023339820"
     }
   ],
   "volgende": {
     "datum": "2026-12-12",
-    "label": "Na het nieuwe nee van MR en Vooruit is niet duidelijk hoe het verder moet. Deadline blijft 1 januari."
+    "label": "Om 13 uur biedt De Wever zijn ontslag aan bij de koning. Wat de koning beslist, is nog niet bekend."
   },
-  "weerbericht": "MR en Vooruit zeggen opnieuw nee",
+  "weerbericht": "Conclaaf mislukt, De Wever biedt ontslag aan",
   "fr": {
-    "weerbericht": "MR et Vooruit disent à nouveau non",
-    "samenvatting": "Après quatre jours de conclave, toujours pas d'accord. Le MR et Vooruit ont de nouveau dit non à la proposition de De Wever et la suite reste floue. Sans accord avant le 1er janvier, le gouvernement tombe.",
-    "lourdesReden": "Vooruit voit un pas dans sa direction, mais la chaise est restée vide. Nouvelle tentative mercredi.",
+    "weerbericht": "Échec du conclave, De Wever présente sa démission",
+    "samenvatting": "Après quatre jours de conclave, pas d'accord : le MR et Vooruit ont dit non à la dernière proposition. De Wever présente sa démission au Roi samedi à 13 heures.",
+    "lourdesReden": "Le MR et Vooruit ont dit non, le conclave a échoué et De Wever présente sa démission.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Après le nouveau non du MR et de Vooruit, la suite n'est pas claire. L'échéance reste le 1er janvier."
+      "label": "À 13 heures, De Wever présente sa démission au Roi. La décision du Roi n'est pas encore connue."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Pas d'accord au conclave. De Wever informe ses ministres qu'il présente sa démission au Roi à 13 heures."
+      },
       {
         "tekst": "Le 4e jour se prolonge dans la nuit, De Wever passe aux bilatérales. MR et Vooruit disent à nouveau non à sa proposition."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Premier contenu qui filtre : un projet de nouveaux bons d’État avec un précompte mobilier de 15 % est sur la table du conclave."
-      },
-      {
-        "tekst": "Le deuxième jour commence à 11h, une heure plus tard que prévu. À leur arrivée au Lambermont, personne ne fait de commentaire."
       }
     ]
   },
   "de": {
-    "weerbericht": "MR und Vooruit sagen erneut Nein",
-    "samenvatting": "Nach vier Konklavetagen gibt es noch keine Einigung. MR und Vooruit sagten erneut Nein zum Vorschlag von De Wever, wie es weitergeht, ist unklar. Ohne Einigung vor dem 1. Januar fällt die Regierung.",
-    "lourdesReden": "Vooruit sieht einen Schritt in seine Richtung, aber der Stuhl blieb leer. Mittwoch folgt ein neuer Versuch.",
+    "weerbericht": "Konklave gescheitert, De Wever bietet Rücktritt an",
+    "samenvatting": "Nach vier Konklavetagen gibt es keine Einigung: MR und Vooruit sagten Nein zum letzten Vorschlag. De Wever bietet am Samstag um 13 Uhr dem König seinen Rücktritt an.",
+    "lourdesReden": "MR und Vooruit sagten Nein, das Konklave scheiterte und De Wever bietet seinen Rücktritt an.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Nach dem erneuten Nein von MR und Vooruit ist unklar, wie es weitergeht. Frist bleibt der 1. Januar."
+      "label": "Um 13 Uhr bietet De Wever dem König seinen Rücktritt an. Was der König entscheidet, ist noch offen."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Keine Einigung im Konklave. De Wever teilt seinen Ministern mit, dass er um 13 Uhr dem König seinen Rücktritt anbietet."
+      },
       {
         "tekst": "Tag 4 dauert bis in die Nacht, De Wever wechselt zu Einzelgesprächen. MR und Vooruit sagen erneut Nein zu seinem Vorschlag."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Erste Inhalte sickern durch: Im Konklave liegt ein Vorschlag für neue Staatsanleihen mit 15 Prozent Quellensteuer auf dem Tisch."
-      },
-      {
-        "tekst": "Tag zwei beginnt um 11 Uhr, eine Stunde später als geplant. Bei der Ankunft im Lambermont schweigen alle."
       }
     ]
   }
