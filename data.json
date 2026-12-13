@@ -29,6 +29,12 @@
   "tijdlijn": [
     {
       "datum": "2026-12-13",
+      "tekst": "Ook CD&V-vicepremier Van Peteghem hint op een doorstart. Vlaams Belang wil zo snel mogelijk verkiezingen.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/was-doorstart-na-val-van-regering-bewuste-strategie-daar-lijkt~1796023339820"
+    },
+    {
+      "datum": "2026-12-13",
       "tekst": "Een dag na de val zijn er al contacten over een doorstart. Volgens VRT wil geen enkele partij naar verkiezingen.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/de-wever-nva-al-15-uur-bij-koning-mahdi-cdv-gewone-men~1796023339820"
@@ -92,12 +98,6 @@
       "tekst": "Op dag drie legt De Wever een nieuw begrotingsvoorstel op tafel, na twee dagen opmerkingen lijn per lijn op het vorige.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsoverleg-om-2-uur-vannacht-afgelopen-rousseau-akkoor~1796023339820/"
-    },
-    {
-      "datum": "2026-12-09",
-      "tekst": "Dag drie begint twee uur later dan gepland. Op de achtergrond woedt een rel rond CD&V-minister Verlinden, die Mahdi blijft steunen.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-begonnen-mahdi-naar-binnen-in-de-veronderst~1796023339820/"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le vice-Premier Van Peteghem (CD&V) évoque lui aussi un redémarrage. Le Vlaams Belang veut des élections au plus vite."
+      },
       {
         "tekst": "Un jour après la chute, des contacts ont déjà lieu pour un redémarrage. Selon la VRT, aucun parti ne veut d'élections."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Au troisième jour, De Wever dépose une nouvelle proposition budgétaire, après deux jours de remarques ligne par ligne sur la précédente."
-      },
-      {
-        "tekst": "Le troisième jour débute deux heures plus tard que prévu. En toile de fond, une polémique autour de la ministre Verlinden (CD&V)."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Auch Vizepremier Van Peteghem (CD&V) deutet einen Neustart an. Der Vlaams Belang will so schnell wie möglich Wahlen."
+      },
       {
         "tekst": "Einen Tag nach dem Sturz gibt es schon Kontakte über einen Neustart. Laut VRT will keine Partei Wahlen."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "An Tag drei legt De Wever einen neuen Haushaltsvorschlag vor, nach zwei Tagen Anmerkungen Zeile für Zeile zum vorherigen."
-      },
-      {
-        "tekst": "Tag drei beginnt zwei Stunden später als geplant. Im Hintergrund tobt ein Streit um CD&V-Ministerin Verlinden, die Mahdi weiter stützt."
       }
     ]
   }
