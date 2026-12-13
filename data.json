@@ -21,12 +21,18 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 100,
-  "lourdesReden": "De koning heeft het ontslag aanvaard. Deze regering maakt geen begroting meer.",
+  "lourdes": 95,
+  "lourdesReden": "De regering is gevallen, maar de partijen polsen al naar een doorstart.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 6,
   "samenvatting": "Het conclaaf strandde op een nee van MR en Vooruit. Zaterdag aanvaardde de koning het ontslag van De Wever: de regering is gevallen en in lopende zaken. Er komt geen begroting van deze regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-13",
+      "tekst": "Een dag na de val zijn er al contacten over een doorstart. Volgens VRT wil geen enkele partij naar verkiezingen.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/de-wever-nva-al-15-uur-bij-koning-mahdi-cdv-gewone-men~1796023339820"
+    },
     {
       "datum": "2026-12-12",
       "tekst": "Reacties op de val: PS-voorzitter Magnette ziet geen andere uitweg dan verkiezingen, MR-voorzitter Bouchez denkt aan een doorstart.",
@@ -92,26 +98,20 @@
       "tekst": "Dag drie begint twee uur later dan gepland. Op de achtergrond woedt een rel rond CD&V-minister Verlinden, die Mahdi blijft steunen.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-begonnen-mahdi-naar-binnen-in-de-veronderst~1796023339820/"
-    },
-    {
-      "datum": "2026-12-08",
-      "tekst": "Sommige regeringsleden hopen op een akkoord tegen het einde van het weekend. De vicepremiers zouden eind deze week aanschuiven.",
-      "bron": "21News",
-      "url": "https://www.21news.be/les-negociations-budgetaires-federales-marquent-une-pause-jusqua-mercredi/"
     }
   ],
   "volgende": {
     "datum": "2026-12-14",
-    "label": "Verkiezingen of een doorstart? Voor vervroegde verkiezingen moet eerst de Kamer beslissen."
+    "label": "Er zijn contacten over een doorstart. Voor vervroegde verkiezingen moet eerst de Kamer beslissen."
   },
-  "weerbericht": "Regering gevallen, lopende zaken",
+  "weerbericht": "Regering gevallen, gefluister over doorstart",
   "fr": {
-    "weerbericht": "Gouvernement tombé, affaires courantes",
+    "weerbericht": "Gouvernement tombé, on chuchote un redémarrage",
     "samenvatting": "Le conclave a échoué sur un non du MR et de Vooruit. Samedi, le Roi a accepté la démission de De Wever : le gouvernement est tombé et en affaires courantes. Ce gouvernement ne fera pas de budget.",
-    "lourdesReden": "Le Roi a accepté la démission. Ce gouvernement ne fera plus de budget.",
+    "lourdesReden": "Le gouvernement est tombé, mais les partis sondent déjà un redémarrage.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Élections ou redémarrage ? Pour des élections anticipées, la Chambre doit d'abord se prononcer."
+      "label": "Des contacts ont lieu pour un redémarrage. Pour des élections anticipées, la Chambre doit d'abord se prononcer."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Un jour après la chute, des contacts ont déjà lieu pour un redémarrage. Selon la VRT, aucun parti ne veut d'élections."
+      },
       {
         "tekst": "Réactions à la chute : Magnette (PS) ne voit pas d'autre issue que des élections, Bouchez (MR) songe à un redémarrage."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le troisième jour débute deux heures plus tard que prévu. En toile de fond, une polémique autour de la ministre Verlinden (CD&V)."
-      },
-      {
-        "tekst": "Certains membres du gouvernement espèrent un accord d'ici la fin du week-end. Les vice-Premiers rejoindraient la table en fin de semaine."
       }
     ]
   },
   "de": {
-    "weerbericht": "Regierung gestürzt, geschäftsführend",
+    "weerbericht": "Regierung gestürzt, Gerüchte über Neustart",
     "samenvatting": "Das Konklave scheiterte am Nein von MR und Vooruit. Am Samstag nahm der König den Rücktritt von De Wever an: Die Regierung ist gestürzt und geschäftsführend. Von ihr kommt kein Haushalt.",
-    "lourdesReden": "Der König hat den Rücktritt angenommen. Diese Regierung macht keinen Haushalt mehr.",
+    "lourdesReden": "Die Regierung ist gestürzt, aber die Parteien loten schon einen Neustart aus.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Wahlen oder Neustart? Für vorgezogene Wahlen muss zuerst die Kammer entscheiden."
+      "label": "Es gibt Kontakte über einen Neustart. Für vorgezogene Wahlen muss zuerst die Kammer entscheiden."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Einen Tag nach dem Sturz gibt es schon Kontakte über einen Neustart. Laut VRT will keine Partei Wahlen."
+      },
       {
         "tekst": "Reaktionen auf den Sturz: Magnette (PS) sieht keinen anderen Ausweg als Wahlen, Bouchez (MR) denkt an einen Neustart."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Tag drei beginnt zwei Stunden später als geplant. Im Hintergrund tobt ein Streit um CD&V-Ministerin Verlinden, die Mahdi weiter stützt."
-      },
-      {
-        "tekst": "Manche Regierungsmitglieder hoffen auf eine Einigung bis Ende des Wochenendes. Die Vizepremiers sollen Ende der Woche dazukommen."
       }
     ]
   }
