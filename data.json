@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-13",
+  "bijgewerkt": "2026-12-14",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -27,6 +27,12 @@
   "paleisbezoeken": 6,
   "samenvatting": "Het conclaaf strandde op een nee van MR en Vooruit. Zaterdag aanvaardde de koning het ontslag van De Wever: de regering is gevallen en in lopende zaken. Er komt geen begroting van deze regering.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-14",
+      "tekst": "Rousseau sluit een regering-De Wever II niet uit, maar ziet er geen nut in zolang de inhoud niet verandert.",
+      "bron": "BRUZZ",
+      "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"
+    },
     {
       "datum": "2026-12-13",
       "tekst": "Ook CD&V-vicepremier Van Peteghem hint op een doorstart. Vlaams Belang wil zo snel mogelijk verkiezingen.",
@@ -92,12 +98,6 @@
       "tekst": "Overleg rond 2 uur 's nachts afgelopen. Rousseau: \"Een akkoord is nog niet gelukt, maar we blijven proberen.\" Vrijdag wellicht verder.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsoverleg-om-2-uur-vannacht-afgelopen-rousseau-akkoor~1796023339820/"
-    },
-    {
-      "datum": "2026-12-09",
-      "tekst": "Op dag drie legt De Wever een nieuw begrotingsvoorstel op tafel, na twee dagen opmerkingen lijn per lijn op het vorige.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/begrotingsoverleg-om-2-uur-vannacht-afgelopen-rousseau-akkoor~1796023339820/"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Rousseau n'exclut pas un gouvernement De Wever II, mais n'y voit aucun intérêt tant que le contenu ne change pas."
+      },
       {
         "tekst": "Le vice-Premier Van Peteghem (CD&V) évoque lui aussi un redémarrage. Le Vlaams Belang veut des élections au plus vite."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Les discussions s'achèvent vers 2h du matin. Rousseau : \"Pas encore d'accord, mais on continue d'essayer.\" Reprise sans doute vendredi."
-      },
-      {
-        "tekst": "Au troisième jour, De Wever dépose une nouvelle proposition budgétaire, après deux jours de remarques ligne par ligne sur la précédente."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Rousseau schließt eine Regierung De Wever II nicht aus, sieht aber keinen Sinn darin, solange sich der Inhalt nicht ändert."
+      },
       {
         "tekst": "Auch Vizepremier Van Peteghem (CD&V) deutet einen Neustart an. Der Vlaams Belang will so schnell wie möglich Wahlen."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Gespräche gegen 2 Uhr nachts beendet. Rousseau: \"Eine Einigung ist noch nicht gelungen, aber wir versuchen es weiter.\" Wohl Freitag weiter."
-      },
-      {
-        "tekst": "An Tag drei legt De Wever einen neuen Haushaltsvorschlag vor, nach zwei Tagen Anmerkungen Zeile für Zeile zum vorherigen."
       }
     ]
   }
