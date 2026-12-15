@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-14",
+  "bijgewerkt": "2026-12-15",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -36,6 +36,12 @@
     {
       "datum": "2026-12-14",
       "tekst": "Rousseau sluit een regering-De Wever II niet uit, maar ziet er geen nut in zolang de inhoud niet verandert.",
+      "bron": "BRUZZ",
+      "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"
+    },
+    {
+      "datum": "2026-12-13",
+      "tekst": "N-VA-fractieleider Ronse: zijn partij steunt dinsdag geen motie om de Kamer te ontbinden.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"
     },
@@ -92,17 +98,11 @@
       "tekst": "In de Kamer hoopt De Wever op een doorbraak dit weekend, maar hij geeft geen details over zijn nieuwe voorstel.",
       "bron": "Business AM",
       "url": "https://businessam.be/de-wever-hoopt-dit-weekend-op-doorbraak-in-begrotingsonderhandelingen-maar-weigert-details-te-geven-over-meest-recente-voorstellen"
-    },
-    {
-      "datum": "2026-12-10",
-      "tekst": "Vooruit vindt het nieuwe voorstel nog onvoldoende. De index blijft het knelpunt; zorg en pensioenen mogen de rekening niet betalen.",
-      "bron": "La DH",
-      "url": "https://www.dhnet.be/actu/belgique/2026/12/10/crise-gouvernementale-vooruit-juge-la-proposition-budgetaire-sur-la-table-toujours-insuffisante-YSTQ3YC3ZJH7HC2IVCWAWGH6ZU/"
     }
   ],
   "volgende": {
-    "datum": "2026-12-14",
-    "label": "Er zijn contacten over een doorstart. Voor vervroegde verkiezingen moet eerst de Kamer beslissen."
+    "datum": "2026-12-15",
+    "label": "Dinsdagnamiddag vergadert de Kamer. N-VA steunt geen motie om de Kamer te ontbinden."
   },
   "weerbericht": "Regering gevallen, gefluister over doorstart",
   "fr": {
@@ -111,7 +111,7 @@
     "lourdesReden": "Le gouvernement est tombé, mais les partis sondent déjà un redémarrage.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Des contacts ont lieu pour un redémarrage. Pour des élections anticipées, la Chambre doit d'abord se prononcer."
+      "label": "La Chambre se réunit mardi après-midi. La N-VA ne soutient aucune motion de dissolution."
     },
     "gemisteDeadlines": [
       {
@@ -133,6 +133,9 @@
       },
       {
         "tekst": "Rousseau n'exclut pas un gouvernement De Wever II, mais n'y voit aucun intérêt tant que le contenu ne change pas."
+      },
+      {
+        "tekst": "Le chef de groupe N-VA Ronse : son parti ne soutiendra mardi aucune motion de dissolution de la Chambre."
       },
       {
         "tekst": "Le vice-Premier Van Peteghem (CD&V) évoque lui aussi un redémarrage. Le Vlaams Belang veut des élections au plus vite."
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "À la Chambre, De Wever espère une percée ce week-end, mais ne donne aucun détail sur sa nouvelle proposition."
-      },
-      {
-        "tekst": "Vooruit juge la nouvelle proposition encore insuffisante. L'index reste le point dur, et soins et pensions ne doivent pas payer l'addition."
       }
     ]
   },
@@ -172,7 +172,7 @@
     "lourdesReden": "Die Regierung ist gestürzt, aber die Parteien loten schon einen Neustart aus.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Es gibt Kontakte über einen Neustart. Für vorgezogene Wahlen muss zuerst die Kammer entscheiden."
+      "label": "Die Kammer tagt am Dienstagnachmittag. Die N-VA unterstützt keinen Auflösungsantrag."
     },
     "gemisteDeadlines": [
       {
@@ -194,6 +194,9 @@
       },
       {
         "tekst": "Rousseau schließt eine Regierung De Wever II nicht aus, sieht aber keinen Sinn darin, solange sich der Inhalt nicht ändert."
+      },
+      {
+        "tekst": "N-VA-Fraktionschef Ronse: Seine Partei unterstützt am Dienstag keinen Antrag zur Auflösung der Kammer."
       },
       {
         "tekst": "Auch Vizepremier Van Peteghem (CD&V) deutet einen Neustart an. Der Vlaams Belang will so schnell wie möglich Wahlen."
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "In der Kammer hofft De Wever auf einen Durchbruch am Wochenende, nennt aber keine Details zu seinem neuen Vorschlag."
-      },
-      {
-        "tekst": "Vooruit hält den neuen Vorschlag für unzureichend. Der Index bleibt der Knackpunkt, und Pflege und Renten sollen nicht die Rechnung zahlen."
       }
     ]
   }
