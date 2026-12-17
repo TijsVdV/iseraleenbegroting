@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-15",
+  "bijgewerkt": "2026-12-17",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -102,7 +102,7 @@
   ],
   "volgende": {
     "datum": "2026-12-17",
-    "label": "Donderdag wordt De Wever in de Kamer verwacht voor het vragenuurtje. De Kamer is niet ontbonden."
+    "label": "Vandaag om 14.15 uur spreekt De Wever voor het eerst in de Kamer sinds zijn ontslag. De Kamer stemt ook over voorlopige twaalfden voor begin 2027."
   },
   "weerbericht": "Regering gevallen, gefluister over doorstart",
   "fr": {
@@ -111,7 +111,7 @@
     "lourdesReden": "Le gouvernement est tombé, mais les partis sondent déjà un redémarrage.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Jeudi, De Wever est attendu à la Chambre pour l'heure des questions. La Chambre n'est pas dissoute."
+      "label": "Aujourd'hui à 14h15, De Wever s'exprime pour la première fois à la Chambre depuis sa démission. La Chambre vote aussi des douzièmes provisoires pour début 2027."
     },
     "gemisteDeadlines": [
       {
@@ -172,7 +172,7 @@
     "lourdesReden": "Die Regierung ist gestürzt, aber die Parteien loten schon einen Neustart aus.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Am Donnerstag wird De Wever zur Fragestunde in der Kammer erwartet. Die Kammer ist nicht aufgelöst."
+      "label": "Heute um 14.15 Uhr spricht De Wever erstmals seit seinem Rücktritt in der Kammer. Die Kammer stimmt auch über vorläufige Zwölftel für Anfang 2027 ab."
     },
     "gemisteDeadlines": [
       {
