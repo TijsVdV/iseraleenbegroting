@@ -21,12 +21,18 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 95,
-  "lourdesReden": "De regering is gevallen, maar de partijen polsen al naar een doorstart.",
+  "lourdes": 98,
+  "lourdesReden": "De Wever bereidt verkiezingen voor. Een nieuwe meerderheid sluit hij niet uit, maar die is niet in zicht.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 6,
-  "samenvatting": "Het conclaaf strandde op een nee van MR en Vooruit. Zaterdag aanvaardde de koning het ontslag van De Wever: de regering is gevallen en in lopende zaken. Er komt geen begroting van deze regering.",
+  "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. In de Kamer zette De Wever op 17 december de deur open voor vervroegde verkiezingen. Een doorstart sluit hij niet helemaal uit.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-17",
+      "tekst": "In de Kamer zet De Wever de deur open voor vervroegde verkiezingen. Eerst bereidt de regering een verklaring tot grondwetsherziening voor.",
+      "bron": "L'Avenir",
+      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/17/crise-de-larizona-bart-de-wever-va-preparer-une-revision-de-la-constitution-et-convoquer-de-nouvelles-elections-UHC76DL7JZGORKRRX5HPCW2ZSU/"
+    },
     {
       "datum": "2026-12-15",
       "tekst": "De Wever komt niet naar de Kamer. De vijf meerderheidspartijen en Anders stemmen de oppositiemoties om hem te vorderen weg.",
@@ -92,26 +98,20 @@
       "tekst": "Dag 4 gaat de nacht in, De Wever schakelt over op bilaterale gesprekken. MR en Vooruit zeggen opnieuw nee tegen zijn voorstel.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/mr-en-vooruit-zeggen-nee-tegen-voorstel-van-de-wever-niet-duide~1796023339820/"
-    },
-    {
-      "datum": "2026-12-11",
-      "tekst": "Dag 4 van het conclaaf begint om 15 uur in Lambermont. De Wever gaat binnen zonder iets tegen de pers te zeggen.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/begrotingsconclaaf-staat-voor-make-or-breakmoment-dit-weekend~1796023339820"
     }
   ],
   "volgende": {
-    "datum": "2026-12-17",
-    "label": "Vandaag om 14.15 uur spreekt De Wever voor het eerst in de Kamer sinds zijn ontslag. De Kamer stemt ook over voorlopige twaalfden voor begin 2027."
+    "datum": "2026-12-18",
+    "label": "De regering bereidt een verklaring tot grondwetsherziening voor, de stap voor de ontbinding van de Kamer."
   },
-  "weerbericht": "Regering gevallen, gefluister over doorstart",
+  "weerbericht": "De Wever opent de deur naar verkiezingen",
   "fr": {
-    "weerbericht": "Gouvernement tombé, on chuchote un redémarrage",
-    "samenvatting": "Le conclave a échoué sur un non du MR et de Vooruit. Samedi, le Roi a accepté la démission de De Wever : le gouvernement est tombé et en affaires courantes. Ce gouvernement ne fera pas de budget.",
-    "lourdesReden": "Le gouvernement est tombé, mais les partis sondent déjà un redémarrage.",
+    "weerbericht": "De Wever ouvre la porte aux élections",
+    "samenvatting": "Le gouvernement De Wever est tombé le 12 décembre et est en affaires courantes. Le 17 décembre, à la Chambre, De Wever a ouvert la voie à des élections anticipées, sans exclure totalement une relance.",
+    "lourdesReden": "De Wever prépare des élections. Il n'exclut pas une nouvelle majorité, mais elle n'est pas en vue.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Aujourd'hui à 14h15, De Wever s'exprime pour la première fois à la Chambre depuis sa démission. La Chambre vote aussi des douzièmes provisoires pour début 2027."
+      "label": "Le gouvernement prépare une déclaration de révision de la Constitution, l'étape avant la dissolution de la Chambre."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "À la Chambre, De Wever ouvre la voie à des élections anticipées. Le gouvernement prépare d'abord une révision de la Constitution."
+      },
       {
         "tekst": "De Wever ne vient pas à la Chambre. Les cinq partis de la majorité et Anders rejettent les motions de l'opposition."
       },
@@ -160,19 +163,16 @@
       },
       {
         "tekst": "Le 4e jour se prolonge dans la nuit, De Wever passe aux bilatérales. MR et Vooruit disent à nouveau non à sa proposition."
-      },
-      {
-        "tekst": "Le 4e jour du conclave débute à 15 heures au Lambermont. De Wever entre sans dire un mot à la presse."
       }
     ]
   },
   "de": {
-    "weerbericht": "Regierung gestürzt, Gerüchte über Neustart",
-    "samenvatting": "Das Konklave scheiterte am Nein von MR und Vooruit. Am Samstag nahm der König den Rücktritt von De Wever an: Die Regierung ist gestürzt und geschäftsführend. Von ihr kommt kein Haushalt.",
-    "lourdesReden": "Die Regierung ist gestürzt, aber die Parteien loten schon einen Neustart aus.",
+    "weerbericht": "De Wever öffnet die Tür für Wahlen",
+    "samenvatting": "Die Regierung De Wever ist seit dem 12. Dezember gestürzt und geschäftsführend. Am 17. Dezember öffnete De Wever in der Kammer die Tür für vorgezogene Wahlen, ohne einen Neustart ganz auszuschließen.",
+    "lourdesReden": "De Wever bereitet Wahlen vor. Eine neue Mehrheit schließt er nicht aus, sie ist aber nicht in Sicht.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Heute um 14.15 Uhr spricht De Wever erstmals seit seinem Rücktritt in der Kammer. Die Kammer stimmt auch über vorläufige Zwölftel für Anfang 2027 ab."
+      "label": "Die Regierung bereitet eine Erklärung zur Verfassungsrevision vor, den Schritt vor der Auflösung der Kammer."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "In der Kammer öffnet De Wever die Tür für vorgezogene Wahlen. Zuerst bereitet die Regierung eine Erklärung zur Verfassungsrevision vor."
+      },
       {
         "tekst": "De Wever kommt nicht in die Kammer. Die fünf Mehrheitsparteien und Anders lehnen die Anträge der Opposition ab."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Tag 4 dauert bis in die Nacht, De Wever wechselt zu Einzelgesprächen. MR und Vooruit sagen erneut Nein zu seinem Vorschlag."
-      },
-      {
-        "tekst": "Tag 4 des Konklaves beginnt um 15 Uhr im Lambermont. De Wever geht hinein, ohne mit der Presse zu sprechen."
       }
     ]
   }
