@@ -29,6 +29,12 @@
   "tijdlijn": [
     {
       "datum": "2026-12-17",
+      "tekst": "MR weigert te praten over een grondwetsherziening en wil terug naar de begrotingstafel. Zonder MR komt die verklaring er niet.",
+      "bron": "La Libre",
+      "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/17/meme-pour-enterrer-le-gouvernement-larizona-ne-parvient-pas-a-se-mettre-daccord-4DIA4QH4VBBLZJNTV6IEZOSC34/"
+    },
+    {
+      "datum": "2026-12-17",
       "tekst": "Volgens RTBF volgen verkiezingen binnen 40 dagen na de herzieningsverklaring, wellicht in maart. Bouchez ontkent dat het zover komt.",
       "bron": "RTBF",
       "url": "https://www.rtbf.be/article/bart-de-wever-annonce-l-activation-de-l-article-195-de-la-constitution-etape-vers-des-elections-que-dit-il-11831710"
@@ -92,17 +98,11 @@
       "tekst": "Na bijna twee uur op het paleis aanvaardt de koning het ontslag van De Wever. De regering is in lopende zaken.",
       "bron": "RTBF",
       "url": "https://www.rtbf.be/article/direct-le-roi-a-accepte-la-demission-de-bart-de-wever-le-gouvernement-federal-est-en-affaires-courantes-11829166"
-    },
-    {
-      "datum": "2026-12-12",
-      "tekst": "Geen akkoord na het conclaaf. De Wever meldt zijn ministers dat hij om 13 uur zijn ontslag aanbiedt aan de koning.",
-      "bron": "RTBF",
-      "url": "https://rtbf.be/article/bart-de-wever-se-rend-au-palais-a-13h-la-chute-du-gouvernement-federal-11829166"
     }
   ],
   "volgende": {
     "datum": "2026-12-18",
-    "label": "De regering bereidt een verklaring tot grondwetsherziening voor. Verkiezingen volgen dan binnen 40 dagen, wellicht in maart."
+    "label": "De Wever wil verkiezingen via een grondwetsherziening, maar MR blokkeert die en wil eerst opnieuw over de begroting praten."
   },
   "weerbericht": "De Wever opent de deur naar verkiezingen",
   "fr": {
@@ -111,7 +111,7 @@
     "lourdesReden": "De Wever prépare des élections. Il n'exclut pas une nouvelle majorité, mais elle n'est pas en vue.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
-      "label": "Le gouvernement prépare une déclaration de révision de la Constitution. Des élections suivraient dans les 40 jours, sans doute en mars."
+      "label": "De Wever veut des élections via une révision de la Constitution, mais le MR bloque et veut d'abord rediscuter du budget."
     },
     "gemisteDeadlines": [
       {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le MR refuse de discuter d'une révision de la Constitution et veut revenir à la table budgétaire. Sans le MR, pas de déclaration."
+      },
       {
         "tekst": "Selon la RTBF, des élections suivraient dans les 40 jours après la déclaration de révision, sans doute en mars. Bouchez le dément."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Après près de deux heures au Palais, le Roi accepte la démission de De Wever. Le gouvernement est en affaires courantes."
-      },
-      {
-        "tekst": "Pas d'accord au conclave. De Wever informe ses ministres qu'il présente sa démission au Roi à 13 heures."
       }
     ]
   },
@@ -172,7 +172,7 @@
     "lourdesReden": "De Wever bereitet Wahlen vor. Eine neue Mehrheit schließt er nicht aus, sie ist aber nicht in Sicht.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
-      "label": "Die Regierung bereitet eine Erklärung zur Verfassungsrevision vor. Wahlen folgen dann binnen 40 Tagen, wohl im März."
+      "label": "De Wever will Wahlen über eine Verfassungsrevision, doch die MR blockiert und will zuerst wieder über den Haushalt reden."
     },
     "gemisteDeadlines": [
       {
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Die MR lehnt Gespräche über eine Verfassungsrevision ab und will zurück an den Haushaltstisch. Ohne MR kommt diese Erklärung nicht zustande."
+      },
       {
         "tekst": "Laut RTBF folgen Wahlen binnen 40 Tagen nach der Revisionserklärung, wohl im März. Bouchez bestreitet, dass es so weit kommt."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Nach fast zwei Stunden im Palast nimmt der König den Rücktritt von De Wever an. Die Regierung ist geschäftsführend."
-      },
-      {
-        "tekst": "Keine Einigung im Konklave. De Wever teilt seinen Ministern mit, dass er um 13 Uhr dem König seinen Rücktritt anbietet."
       }
     ]
   }
