@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-21",
+  "bijgewerkt": "2026-12-22",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -27,6 +27,12 @@
   "paleisbezoeken": 6,
   "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. De Wever wil via een grondwetsherziening naar verkiezingen, maar MR blokkeerde dat op 21 december. Er is geen begroting en geen verkiezingsdatum.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-22",
+      "tekst": "Na MR wijst ook de PS een nieuwe staatshervorming af. De grondwetsherziening van De Wever krijgt zo nog minder steun.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/mr-kant-zich-tegen-grondwetsherziening-tijdens-eerste-vergaderin~1796023339820"
+    },
     {
       "datum": "2026-12-21",
       "tekst": "Op de eerste vergadering van de kabinetsexperten over de grondwetsherziening blokkeert MR alles. De weg naar verkiezingen zit vast.",
@@ -92,12 +98,6 @@
       "tekst": "Ook CD&V-vicepremier Van Peteghem hint op een doorstart. Vlaams Belang wil zo snel mogelijk verkiezingen.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/was-doorstart-na-val-van-regering-bewuste-strategie-daar-lijkt~1796023339820"
-    },
-    {
-      "datum": "2026-12-13",
-      "tekst": "Een dag na de val zijn er al contacten over een doorstart. Volgens VRT wil geen enkele partij naar verkiezingen.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/de-wever-nva-al-15-uur-bij-koning-mahdi-cdv-gewone-men~1796023339820"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Après le MR, le PS rejette aussi une nouvelle réforme de l'État. La révision de la Constitution de De Wever perd encore du soutien."
+      },
       {
         "tekst": "À la première réunion des experts des cabinets sur la révision de la Constitution, le MR bloque tout. La voie des élections est coincée."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Le vice-Premier Van Peteghem (CD&V) évoque lui aussi un redémarrage. Le Vlaams Belang veut des élections au plus vite."
-      },
-      {
-        "tekst": "Un jour après la chute, des contacts ont déjà lieu pour un redémarrage. Selon la VRT, aucun parti ne veut d'élections."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Nach der MR lehnt auch die PS eine neue Staatsreform ab. De Wevers Verfassungsrevision verliert damit weiter an Rückhalt."
+      },
       {
         "tekst": "Beim ersten Treffen der Kabinettsexperten zur Verfassungsrevision blockiert die MR alles. Der Weg zu Wahlen ist versperrt."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Auch Vizepremier Van Peteghem (CD&V) deutet einen Neustart an. Der Vlaams Belang will so schnell wie möglich Wahlen."
-      },
-      {
-        "tekst": "Einen Tag nach dem Sturz gibt es schon Kontakte über einen Neustart. Laut VRT will keine Partei Wahlen."
       }
     ]
   }
