@@ -29,6 +29,12 @@
   "tijdlijn": [
     {
       "datum": "2026-12-22",
+      "tekst": "Vicepremier Jambon sprak met MR-voorzitter Bouchez over een mogelijke doorstart. Bouchez noemt een doorstart de enige weg.",
+      "bron": "VRT NWS",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/na-mr-wijst-nu-ook-ps-een-nieuwe-staatshervorming-af-~1796023339820"
+    },
+    {
+      "datum": "2026-12-22",
       "tekst": "Na MR wijst ook de PS een nieuwe staatshervorming af. De grondwetsherziening van De Wever krijgt zo nog minder steun.",
       "bron": "VRT NWS",
       "url": "https://vrt.be/vrtnws/nl/liveblog/mr-kant-zich-tegen-grondwetsherziening-tijdens-eerste-vergaderin~1796023339820"
@@ -92,12 +98,6 @@
       "tekst": "N-VA-fractieleider Ronse: zijn partij steunt dinsdag geen motie om de Kamer te ontbinden.",
       "bron": "BRUZZ",
       "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"
-    },
-    {
-      "datum": "2026-12-13",
-      "tekst": "Ook CD&V-vicepremier Van Peteghem hint op een doorstart. Vlaams Belang wil zo snel mogelijk verkiezingen.",
-      "bron": "VRT NWS",
-      "url": "https://vrt.be/vrtnws/nl/liveblog/was-doorstart-na-val-van-regering-bewuste-strategie-daar-lijkt~1796023339820"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Le vice-Premier Jambon a parlé avec le président du MR Bouchez d'une éventuelle relance. Pour Bouchez, c'est la seule voie."
+      },
       {
         "tekst": "Après le MR, le PS rejette aussi une nouvelle réforme de l'État. La révision de la Constitution de De Wever perd encore du soutien."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Le chef de groupe N-VA Ronse : son parti ne soutiendra mardi aucune motion de dissolution de la Chambre."
-      },
-      {
-        "tekst": "Le vice-Premier Van Peteghem (CD&V) évoque lui aussi un redémarrage. Le Vlaams Belang veut des élections au plus vite."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Vizepremier Jambon sprach mit MR-Chef Bouchez über einen möglichen Neustart. Für Bouchez ist das der einzige Weg."
+      },
       {
         "tekst": "Nach der MR lehnt auch die PS eine neue Staatsreform ab. De Wevers Verfassungsrevision verliert damit weiter an Rückhalt."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "N-VA-Fraktionschef Ronse: Seine Partei unterstützt am Dienstag keinen Antrag zur Auflösung der Kammer."
-      },
-      {
-        "tekst": "Auch Vizepremier Van Peteghem (CD&V) deutet einen Neustart an. Der Vlaams Belang will so schnell wie möglich Wahlen."
       }
     ]
   }
