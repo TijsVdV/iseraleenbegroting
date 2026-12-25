@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-23",
+  "bijgewerkt": "2026-12-25",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -27,6 +27,12 @@
   "paleisbezoeken": 6,
   "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. De Wever wil via een grondwetsherziening naar verkiezingen, maar MR blokkeerde dat op 21 december. Op 22 december polste Jambon bij Bouchez toch naar een doorstart.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-24",
+      "tekst": "In zijn kersttoespraak noemt koning Filip het uitblijven van een begroting een collectieve mislukking die vermeden had kunnen worden.",
+      "bron": "RTBF",
+      "url": "https://www.rtbf.be/article/echec-collectif-aurait-pu-etre-evite-dans-son-discours-de-noel-le-roi-ne-menage-pas-les-partis-au-pouvoir-au-federal-11834503"
+    },
     {
       "datum": "2026-12-23",
       "tekst": "Vooruit reageert met schouderophalen op de nieuwe poging tot doorstart en gelooft er weinig in.",
@@ -92,12 +98,6 @@
       "tekst": "Ook MR wil de Kamer nog niet ontbinden. Minister Crucke (Les Engagés) acht een akkoord op korte termijn nog mogelijk.",
       "bron": "VRT NWS",
       "url": "https://www.vrt.be/vrtnws/nl/liveblog/ook-mr-wil-kamer-nog-niet-ontbinden-minister-crucke-les-engage~1796023339820/"
-    },
-    {
-      "datum": "2026-12-14",
-      "tekst": "Vooruit eist voor een doorstart garanties over de zorg, de koopkracht en een grotere bijdrage van de rijksten. MR blijft voor een doorstart.",
-      "bron": "Business AM",
-      "url": "https://fr.businessam.be/rousseau-nexclut-pas-la-tenue-delections-et-attribue-a-de-wever-la-responsabilite-de-lechec-des-negociations-budgetaires"
     }
   ],
   "volgende": {
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Dans son discours de Noël, le roi Philippe qualifie l'absence de budget d'échec collectif qui aurait pu être évité."
+      },
       {
         "tekst": "Vooruit accueille la nouvelle tentative de relance avec un haussement d'épaules et n'y croit guère."
       },
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "Le MR ne veut pas non plus dissoudre la Chambre. Le ministre Crucke (Les Engagés) juge un accord encore possible à court terme."
-      },
-      {
-        "tekst": "Vooruit exige des garanties sur les soins, le pouvoir d'achat et une contribution accrue des plus riches. Le MR reste pour un redémarrage."
       }
     ]
   },
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "In seiner Weihnachtsansprache nennt König Philippe den fehlenden Haushalt ein kollektives Scheitern, das vermeidbar gewesen wäre."
+      },
       {
         "tekst": "Vooruit reagiert mit Achselzucken auf den neuen Neustartversuch und glaubt kaum daran."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Auch die MR will die Kammer noch nicht auflösen. Minister Crucke (Les Engagés) hält eine baldige Einigung noch für möglich."
-      },
-      {
-        "tekst": "Vooruit fordert für einen Neustart Garantien zu Pflege, Kaufkraft und einem höheren Beitrag der Reichsten. Die MR bleibt für einen Neustart."
       }
     ]
   }
