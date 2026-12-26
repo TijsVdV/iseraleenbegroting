@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-25",
+  "bijgewerkt": "2026-12-26",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -29,7 +29,7 @@
   "tijdlijn": [
     {
       "datum": "2026-12-24",
-      "tekst": "In zijn kersttoespraak noemt koning Filip het uitblijven van een begroting een collectieve mislukking die vermeden had kunnen worden.",
+      "tekst": "In zijn kersttoespraak noemt koning Filip de val van de regering een collectieve mislukking die vermeden had kunnen worden.",
       "bron": "RTBF",
       "url": "https://www.rtbf.be/article/echec-collectif-aurait-pu-etre-evite-dans-son-discours-de-noel-le-roi-ne-menage-pas-les-partis-au-pouvoir-au-federal-11834503"
     },
@@ -129,7 +129,7 @@
     ],
     "tijdlijn": [
       {
-        "tekst": "Dans son discours de Noël, le roi Philippe qualifie l'absence de budget d'échec collectif qui aurait pu être évité."
+        "tekst": "Dans son discours de Noël, le roi Philippe qualifie la chute du gouvernement d'échec collectif qui aurait pu être évité."
       },
       {
         "tekst": "Vooruit accueille la nouvelle tentative de relance avec un haussement d'épaules et n'y croit guère."
@@ -190,7 +190,7 @@
     ],
     "tijdlijn": [
       {
-        "tekst": "In seiner Weihnachtsansprache nennt König Philippe den fehlenden Haushalt ein kollektives Scheitern, das vermeidbar gewesen wäre."
+        "tekst": "In seiner Weihnachtsansprache nennt König Philippe den Sturz der Regierung ein kollektives Scheitern, das vermeidbar gewesen wäre."
       },
       {
         "tekst": "Vooruit reagiert mit Achselzucken auf den neuen Neustartversuch und glaubt kaum daran."
