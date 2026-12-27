@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-26",
+  "bijgewerkt": "2026-12-27",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -70,6 +70,12 @@
       "url": "https://vrt.be/vrtnws/nl/liveblog/vlaams-belangvoorzitter-tom-van-grieken-denk-niet-dat-stem-op~1796023339820"
     },
     {
+      "datum": "2026-12-18",
+      "tekst": "Nationale Bank-gouverneur Wunsch: om het tekort weer onder 3% te krijgen is een inspanning van ongeveer 25 miljard euro nodig.",
+      "bron": "La DH",
+      "url": "https://www.dhnet.be/actu/belgique/2026/12/18/ca-fait-plusieurs-annees-que-je-le-dis-on-a-une-politique-budgetaire-qui-nest-pas-soutenable-alerte-le-gouverneur-de-la-banque-nationale-NWA7IHXFKBEABERX7FIYUUHYCE/"
+    },
+    {
       "datum": "2026-12-17",
       "tekst": "MR weigert te praten over een grondwetsherziening en wil terug naar de begrotingstafel. Zonder MR komt die verklaring er niet.",
       "bron": "La Libre",
@@ -92,12 +98,6 @@
       "tekst": "De Wever komt niet naar de Kamer. De vijf meerderheidspartijen en Anders stemmen de oppositiemoties om hem te vorderen weg.",
       "bron": "L'Avenir",
       "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/15/bart-de-wever-absent-a-la-chambre-ce-mardi-lopposition-reclame-des-explications-la-majorite-rejette-la-motion-LFTPRIH6AZEQXA6CSJN757HCVM/"
-    },
-    {
-      "datum": "2026-12-14",
-      "tekst": "Ook MR wil de Kamer nog niet ontbinden. Minister Crucke (Les Engagés) acht een akkoord op korte termijn nog mogelijk.",
-      "bron": "VRT NWS",
-      "url": "https://www.vrt.be/vrtnws/nl/liveblog/ook-mr-wil-kamer-nog-niet-ontbinden-minister-crucke-les-engage~1796023339820/"
     }
   ],
   "volgende": {
@@ -150,6 +150,9 @@
         "tekst": "Les experts des cabinets se réunissent lundi sur la révision de la Constitution qui doit mener aux élections. Le MR reste contre."
       },
       {
+        "tekst": "Le gouverneur de la BNB Wunsch : il faut un effort d'environ 25 milliards d'euros pour ramener le déficit sous 3 %."
+      },
+      {
         "tekst": "Le MR refuse de discuter d'une révision de la Constitution et veut revenir à la table budgétaire. Sans le MR, pas de déclaration."
       },
       {
@@ -160,9 +163,6 @@
       },
       {
         "tekst": "De Wever ne vient pas à la Chambre. Les cinq partis de la majorité et Anders rejettent les motions de l'opposition."
-      },
-      {
-        "tekst": "Le MR ne veut pas non plus dissoudre la Chambre. Le ministre Crucke (Les Engagés) juge un accord encore possible à court terme."
       }
     ]
   },
@@ -211,6 +211,9 @@
         "tekst": "Kabinettsexperten beraten am Montag über die Verfassungsrevision, die zu Wahlen führen soll. Die MR bleibt dagegen."
       },
       {
+        "tekst": "Nationalbank-Gouverneur Wunsch: Um das Defizit wieder unter 3 % zu senken, sind etwa 25 Milliarden Euro nötig."
+      },
+      {
         "tekst": "Die MR lehnt Gespräche über eine Verfassungsrevision ab und will zurück an den Haushaltstisch. Ohne MR kommt diese Erklärung nicht zustande."
       },
       {
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "De Wever kommt nicht in die Kammer. Die fünf Mehrheitsparteien und Anders lehnen die Anträge der Opposition ab."
-      },
-      {
-        "tekst": "Auch die MR will die Kammer noch nicht auflösen. Minister Crucke (Les Engagés) hält eine baldige Einigung noch für möglich."
       }
     ]
   }
