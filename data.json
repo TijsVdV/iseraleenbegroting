@@ -21,12 +21,18 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 95,
-  "lourdesReden": "De Wever probeert toch nog een doorstart met een nieuw voorstel aan Vooruit, maar een akkoord is er nog lang niet.",
+  "lourdes": 98,
+  "lourdesReden": "Vooruit wees het laatste voorstel van De Wever af en MR blokkeert de weg naar verkiezingen. Er is geen uitweg in zicht.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 6,
-  "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. MR blokkeert de grondwetsherziening voor verkiezingen. Tijdens de kerstvakantie deed De Wever Vooruit een aangepast begrotingsvoorstel; Vooruit wees het nog niet af.",
+  "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. MR blokkeert de grondwetsherziening voor verkiezingen. Een aangepast begrotingsvoorstel van De Wever, met onder meer een btw-verhoging naar 22%, werd op 29 december door Vooruit afgewezen.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-29",
+      "tekst": "Vooruit wijst het nieuwe voorstel van De Wever af. Volgens de partij blijft het onevenwichtig, met te veel ingrepen in koopkracht en zorg.",
+      "bron": "RTBF",
+      "url": "https://www.rtbf.be/article/vooruit-rejette-la-nouvelle-proposition-de-budget-de-bart-de-wever-et-la-juge-desequilibree-11835618"
+    },
     {
       "datum": "2026-12-29",
       "tekst": "Volgens HLN doet De Wever Vooruit een aangepast begrotingsvoorstel, met minder ingrepen in de index. Vooruit wees het nog niet af.",
@@ -92,23 +98,17 @@
       "tekst": "Volgens RTBF volgen verkiezingen binnen 40 dagen na de herzieningsverklaring, wellicht in maart. Bouchez ontkent dat het zover komt.",
       "bron": "RTBF",
       "url": "https://www.rtbf.be/article/bart-de-wever-annonce-l-activation-de-l-article-195-de-la-constitution-etape-vers-des-elections-que-dit-il-11831710"
-    },
-    {
-      "datum": "2026-12-17",
-      "tekst": "In de Kamer zet De Wever de deur open voor vervroegde verkiezingen. Eerst bereidt de regering een verklaring tot grondwetsherziening voor.",
-      "bron": "L'Avenir",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/17/crise-de-larizona-bart-de-wever-va-preparer-une-revision-de-la-constitution-et-convoquer-de-nouvelles-elections-UHC76DL7JZGORKRRX5HPCW2ZSU/"
     }
   ],
   "volgende": {
     "datum": "2027-01-06",
     "label": "De Kamercommissie houdt een eerste zitting over de verklaring tot herziening van de Grondwet. MR blijft tegen."
   },
-  "weerbericht": "De Wever doet Vooruit een nieuw bod",
+  "weerbericht": "Vooruit zegt nee tegen het nieuwe bod",
   "fr": {
-    "weerbericht": "De Wever fait une nouvelle offre à Vooruit",
-    "samenvatting": "Le gouvernement De Wever est tombé le 12 décembre et est en affaires courantes. Le MR bloque la révision de la Constitution. Pendant les vacances, De Wever a fait à Vooruit une proposition budgétaire modifiée ; Vooruit ne l'a pas encore rejetée.",
-    "lourdesReden": "De Wever tente encore une relance avec une nouvelle offre à Vooruit, mais un accord est encore loin.",
+    "weerbericht": "Vooruit dit non à la nouvelle offre",
+    "samenvatting": "Le gouvernement De Wever est tombé le 12 décembre et est en affaires courantes. Le MR bloque la révision de la Constitution. Une proposition budgétaire modifiée de De Wever, avec notamment la TVA à 22 %, a été rejetée par Vooruit le 29 décembre.",
+    "lourdesReden": "Vooruit a rejeté la dernière offre de De Wever et le MR bloque la voie des élections. Aucune issue en vue.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
       "label": "La commission de la Chambre tient une première séance sur la déclaration de révision de la Constitution. Le MR reste contre."
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Vooruit rejette la nouvelle proposition de De Wever, jugée déséquilibrée, avec trop de mesures sur le pouvoir d'achat et la santé."
+      },
       {
         "tekst": "Selon HLN, De Wever soumet à Vooruit une proposition budgétaire modifiée, avec moins de mesures sur l'index. Vooruit ne l'a pas rejetée."
       },
@@ -160,16 +163,13 @@
       },
       {
         "tekst": "Selon la RTBF, des élections suivraient dans les 40 jours après la déclaration de révision, sans doute en mars. Bouchez le dément."
-      },
-      {
-        "tekst": "À la Chambre, De Wever ouvre la voie à des élections anticipées. Le gouvernement prépare d'abord une révision de la Constitution."
       }
     ]
   },
   "de": {
-    "weerbericht": "De Wever macht Vooruit ein neues Angebot",
-    "samenvatting": "Die Regierung De Wever ist seit dem 12. Dezember gestürzt und geschäftsführend. Die MR blockiert die Verfassungsrevision. In den Ferien legte De Wever Vooruit einen geänderten Haushaltsvorschlag vor; Vooruit lehnte noch nicht ab.",
-    "lourdesReden": "De Wever versucht mit einem neuen Angebot an Vooruit doch noch einen Neustart, doch eine Einigung ist noch fern.",
+    "weerbericht": "Vooruit sagt Nein zum neuen Angebot",
+    "samenvatting": "Die Regierung De Wever ist seit dem 12. Dezember gestürzt und geschäftsführend. Die MR blockiert die Verfassungsrevision. Ein geänderter Haushaltsvorschlag De Wevers, u. a. mit 22 % Mehrwertsteuer, wurde am 29. Dezember von Vooruit abgelehnt.",
+    "lourdesReden": "Vooruit lehnte De Wevers letztes Angebot ab, und die MR blockiert den Weg zu Wahlen. Kein Ausweg in Sicht.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
       "label": "Der Kammerausschuss hält eine erste Sitzung zur Erklärung der Verfassungsrevision ab. Die MR bleibt dagegen."
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Vooruit lehnt De Wevers neuen Vorschlag ab. Er bleibe unausgewogen, mit zu vielen Maßnahmen bei Kaufkraft und Gesundheit."
+      },
       {
         "tekst": "Laut HLN legt De Wever Vooruit einen geänderten Haushaltsvorschlag vor, mit weniger Eingriffen beim Index. Vooruit lehnte noch nicht ab."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "Laut RTBF folgen Wahlen binnen 40 Tagen nach der Revisionserklärung, wohl im März. Bouchez bestreitet, dass es so weit kommt."
-      },
-      {
-        "tekst": "In der Kammer öffnet De Wever die Tür für vorgezogene Wahlen. Zuerst bereitet die Regierung eine Erklärung zur Verfassungsrevision vor."
       }
     ]
   }
