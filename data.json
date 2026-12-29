@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-27",
+  "bijgewerkt": "2026-12-29",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -21,12 +21,18 @@
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
     }
   ],
-  "lourdes": 98,
-  "lourdesReden": "De Wever bereidt verkiezingen voor. Een nieuwe meerderheid sluit hij niet uit, maar die is niet in zicht.",
+  "lourdes": 95,
+  "lourdesReden": "De Wever probeert toch nog een doorstart met een nieuw voorstel aan Vooruit, maar een akkoord is er nog lang niet.",
   "noodbegroting": "Noodbegroting voor begin 2027: bevestigd, tweede jaar op rij",
   "paleisbezoeken": 6,
-  "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. De Wever wil via een grondwetsherziening naar verkiezingen, maar MR blokkeerde dat op 21 december. Op 22 december polste Jambon bij Bouchez toch naar een doorstart.",
+  "samenvatting": "De regering-De Wever is sinds 12 december gevallen en in lopende zaken. MR blokkeert de grondwetsherziening voor verkiezingen. Tijdens de kerstvakantie deed De Wever Vooruit een aangepast begrotingsvoorstel; Vooruit wees het nog niet af.",
   "tijdlijn": [
+    {
+      "datum": "2026-12-29",
+      "tekst": "Volgens HLN doet De Wever Vooruit een aangepast begrotingsvoorstel, met minder ingrepen in de index. Vooruit wees het nog niet af.",
+      "bron": "BRUZZ",
+      "url": "https://www.bruzz.be/actua/politiek/premier-de-wever-doet-nieuw-voorstel-om-vooruit-toch-weer-aan-boord-te-krijgen-2026-12-29"
+    },
     {
       "datum": "2026-12-24",
       "tekst": "In zijn kersttoespraak noemt koning Filip de val van de regering een collectieve mislukking die vermeden had kunnen worden.",
@@ -92,23 +98,17 @@
       "tekst": "In de Kamer zet De Wever de deur open voor vervroegde verkiezingen. Eerst bereidt de regering een verklaring tot grondwetsherziening voor.",
       "bron": "L'Avenir",
       "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/17/crise-de-larizona-bart-de-wever-va-preparer-une-revision-de-la-constitution-et-convoquer-de-nouvelles-elections-UHC76DL7JZGORKRRX5HPCW2ZSU/"
-    },
-    {
-      "datum": "2026-12-15",
-      "tekst": "De Wever komt niet naar de Kamer. De vijf meerderheidspartijen en Anders stemmen de oppositiemoties om hem te vorderen weg.",
-      "bron": "L'Avenir",
-      "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/15/bart-de-wever-absent-a-la-chambre-ce-mardi-lopposition-reclame-des-explications-la-majorite-rejette-la-motion-LFTPRIH6AZEQXA6CSJN757HCVM/"
     }
   ],
   "volgende": {
     "datum": "2027-01-06",
     "label": "De Kamercommissie houdt een eerste zitting over de verklaring tot herziening van de Grondwet. MR blijft tegen."
   },
-  "weerbericht": "MR blokkeert de weg naar verkiezingen",
+  "weerbericht": "De Wever doet Vooruit een nieuw bod",
   "fr": {
-    "weerbericht": "Le MR bloque la voie vers les élections",
-    "samenvatting": "Le gouvernement De Wever est tombé le 12 décembre et est en affaires courantes. De Wever veut aller aux élections via une révision de la Constitution, mais le MR a bloqué le 21 décembre. Le 22, Jambon a sondé Bouchez sur une relance.",
-    "lourdesReden": "De Wever prépare des élections. Il n'exclut pas une nouvelle majorité, mais elle n'est pas en vue.",
+    "weerbericht": "De Wever fait une nouvelle offre à Vooruit",
+    "samenvatting": "Le gouvernement De Wever est tombé le 12 décembre et est en affaires courantes. Le MR bloque la révision de la Constitution. Pendant les vacances, De Wever a fait à Vooruit une proposition budgétaire modifiée ; Vooruit ne l'a pas encore rejetée.",
+    "lourdesReden": "De Wever tente encore une relance avec une nouvelle offre à Vooruit, mais un accord est encore loin.",
     "noodbegroting": "Budget d'urgence pour début 2027 : confirmé, deuxième année de suite",
     "volgende": {
       "label": "La commission de la Chambre tient une première séance sur la déclaration de révision de la Constitution. Le MR reste contre."
@@ -128,6 +128,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Selon HLN, De Wever soumet à Vooruit une proposition budgétaire modifiée, avec moins de mesures sur l'index. Vooruit ne l'a pas rejetée."
+      },
       {
         "tekst": "Dans son discours de Noël, le roi Philippe qualifie la chute du gouvernement d'échec collectif qui aurait pu être évité."
       },
@@ -160,16 +163,13 @@
       },
       {
         "tekst": "À la Chambre, De Wever ouvre la voie à des élections anticipées. Le gouvernement prépare d'abord une révision de la Constitution."
-      },
-      {
-        "tekst": "De Wever ne vient pas à la Chambre. Les cinq partis de la majorité et Anders rejettent les motions de l'opposition."
       }
     ]
   },
   "de": {
-    "weerbericht": "Die MR blockiert den Weg zu Wahlen",
-    "samenvatting": "Die Regierung De Wever ist seit dem 12. Dezember gestürzt und geschäftsführend. De Wever will über eine Verfassungsrevision zu Wahlen, doch die MR blockierte am 21. Dezember. Am 22. lotete Jambon bei Bouchez einen Neustart aus.",
-    "lourdesReden": "De Wever bereitet Wahlen vor. Eine neue Mehrheit schließt er nicht aus, sie ist aber nicht in Sicht.",
+    "weerbericht": "De Wever macht Vooruit ein neues Angebot",
+    "samenvatting": "Die Regierung De Wever ist seit dem 12. Dezember gestürzt und geschäftsführend. Die MR blockiert die Verfassungsrevision. In den Ferien legte De Wever Vooruit einen geänderten Haushaltsvorschlag vor; Vooruit lehnte noch nicht ab.",
+    "lourdesReden": "De Wever versucht mit einem neuen Angebot an Vooruit doch noch einen Neustart, doch eine Einigung ist noch fern.",
     "noodbegroting": "Nothaushalt für Anfang 2027: bestätigt, zum zweiten Mal in Folge",
     "volgende": {
       "label": "Der Kammerausschuss hält eine erste Sitzung zur Erklärung der Verfassungsrevision ab. Die MR bleibt dagegen."
@@ -189,6 +189,9 @@
       }
     ],
     "tijdlijn": [
+      {
+        "tekst": "Laut HLN legt De Wever Vooruit einen geänderten Haushaltsvorschlag vor, mit weniger Eingriffen beim Index. Vooruit lehnte noch nicht ab."
+      },
       {
         "tekst": "In seiner Weihnachtsansprache nennt König Philippe den Sturz der Regierung ein kollektives Scheitern, das vermeidbar gewesen wäre."
       },
@@ -221,9 +224,6 @@
       },
       {
         "tekst": "In der Kammer öffnet De Wever die Tür für vorgezogene Wahlen. Zuerst bereitet die Regierung eine Erklärung zur Verfassungsrevision vor."
-      },
-      {
-        "tekst": "De Wever kommt nicht in die Kammer. Die fünf Mehrheitsparteien und Anders lehnen die Anträge der Opposition ab."
       }
     ]
   }
