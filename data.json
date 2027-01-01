@@ -1,7 +1,7 @@
 {
   "akkoord": false,
   "bedrag": "13 miljard",
-  "bijgewerkt": "2026-12-30",
+  "bijgewerkt": "2027-01-01",
   "eersteDeadline": "2026-07-21",
   "gemisteDeadlines": [
     {
@@ -19,6 +19,10 @@
     {
       "datum": "2026-11-03",
       "label": "‘Uiterlijk dinsdag’ een akkoord. Het werd een ontslag."
+    },
+    {
+      "datum": "2026-12-31",
+      "label": "Akkoord voor Nieuwjaar of de regering valt. Ze viel al op 12 december."
     }
   ],
   "lourdes": 98,
@@ -125,6 +129,9 @@
       },
       {
         "label": "Un accord « au plus tard mardi ». Ce fut une démission."
+      },
+      {
+        "label": "Un accord avant le Nouvel An, sinon le gouvernement tombe. Il est tombé le 12 décembre."
       }
     ],
     "tijdlijn": [
@@ -186,6 +193,9 @@
       },
       {
         "label": "Eine Einigung „spätestens Dienstag“. Es wurde ein Rücktritt."
+      },
+      {
+        "label": "Einigung bis Neujahr, sonst fällt die Regierung. Sie fiel schon am 12. Dezember."
       }
     ],
     "tijdlijn": [
